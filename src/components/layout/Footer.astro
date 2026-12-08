@@ -6,11 +6,6 @@ const lang = getLangFromUrl(Astro.url)
 const t = useTranslations(lang)
 ---
 
-<footer class="flex justify-center">
+<footer class="flex justify-center p-4 text-xs">
   &copy; {today.getFullYear()} Artur Komaristych. {t('footer.rights')}
 </footer>
-<style>
-  footer {
-    @apply p-4 text-xs;
-  }
-</style>

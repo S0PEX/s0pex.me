@@ -5,7 +5,7 @@ import sitemap from '@astrojs/sitemap'
 
 import react from '@astrojs/react'
 
-import tailwind from '@astrojs/tailwind'
+import tailwindcss from '@tailwindcss/vite'
 
 
 import icon from 'astro-icon'
@@ -21,8 +21,10 @@ export default defineConfig({
       redirectToDefaultLocale: false,
     },
   },
+  vite: {
+    plugins: [tailwindcss()],
+  },
   integrations: [
-    tailwind(),
     react(),
     icon(),
     sitemap({

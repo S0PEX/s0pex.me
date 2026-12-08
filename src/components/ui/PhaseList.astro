@@ -49,9 +49,9 @@ const labelled = (months: number) => months / total >= 0.08
         {segments.map((s) => (
           <div class="group/seg relative min-w-0 cursor-default pt-1.5" style={`flex: ${s.months} 1 0`}>
             <div
-              class={`h-2 ${s.shade} transition-all duration-150 group-first/seg:rounded-l group-last/seg:rounded-r group-hover/bar:opacity-30 group-hover/seg:!opacity-100 group-hover/seg:scale-y-150`}
+              class={`h-2 ${s.shade} transition-all duration-150 group-first/seg:rounded-l group-last/seg:rounded-r group-hover/bar:opacity-30 group-hover/seg:opacity-100! group-hover/seg:scale-y-150`}
             />
-            <div class="mt-2 flex flex-col text-xs leading-tight transition-opacity duration-150 group-hover/bar:opacity-40 group-hover/seg:!opacity-100">
+            <div class="mt-2 flex flex-col text-xs leading-tight transition-opacity duration-150 group-hover/bar:opacity-40 group-hover/seg:opacity-100!">
               {labelled(s.months) ? (
                 <>
                   <span class="truncate font-medium">{s.label}</span>
@@ -62,7 +62,7 @@ const labelled = (months: number) => months / total >= 0.08
               )}
             </div>
             <div
-              class={`pointer-events-none absolute bottom-full z-10 mb-1 whitespace-nowrap rounded-md border border-border bg-background px-2 py-1 text-xs opacity-0 shadow-sm transition-opacity duration-150 group-hover/seg:opacity-100 ${s.align}`}
+              class={`pointer-events-none absolute bottom-full z-10 mb-1 whitespace-nowrap rounded-md border border-border bg-background px-2 py-1 text-xs opacity-0 shadow-xs transition-opacity duration-150 group-hover/seg:opacity-100 ${s.align}`}
             >
               <span class="font-medium">{s.label}</span>
               <span class="text-muted-foreground"> · {s.period}</span>

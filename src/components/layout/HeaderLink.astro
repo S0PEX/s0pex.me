@@ -13,20 +13,10 @@ const isActive = href === pathname || href === '/' + subpath?.[0]
 <a
   href={href}
   class:list={[
-    'flex-none text-[1.05rem] font-medium hover:text-foreground/75',
-    { active: isActive },
+    'inline-block flex-none text-[1.05rem] hover:text-foreground/75',
+    isActive ? 'font-bold' : 'font-medium',
   ]}
   {...props}
 >
   <slot />
 </a>
-
-<style>
-  a {
-    @apply inline-block;
-  }
-
-  a.active {
-    @apply font-bold;
-  }
-</style>

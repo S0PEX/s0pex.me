@@ -13,7 +13,7 @@ function getDate(dateFrom: string, dateTo?: string) {
 }
 
 const TimelineDot = () => (
-  <div className="absolute w-3 h-3 bg-gray-400 rounded-full mt-1.5 -start-1.5 border border-white dark:border-gray-900 dark:bg-gray-700"></div>
+  <div className="absolute w-3 h-3 bg-gray-400 rounded-full mt-1.5 -inset-s-1.5 border border-white dark:border-gray-900 dark:bg-gray-700"></div>
 )
 
 const TimelineEntry = ({
@@ -29,7 +29,7 @@ const TimelineEntry = ({
       {getDate(dateFrom, dateTo)}
     </time>
 
-    <div className="flex flex-col justify-between p-3 border rounded-lg shadow-sm sm:flex bg-primary-foreground">
+    <div className="flex flex-col justify-between p-3 border rounded-lg shadow-xs sm:flex bg-primary-foreground">
       <h3
         className={cn(
           'text-lg font-semibold text-gray-900 dark:text-white',
