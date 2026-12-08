@@ -25,7 +25,7 @@ export const ui = {
     'nav.home': 'Startseite',
     'nav.timeline': 'Lebenslauf',
     'hero.location': 'Köln',
-    'hero.linkedin': 'Mit LinkedIn verbinden',
+    'hero.linkedin': 'Auf LinkedIn vernetzen',
     'section.about': 'Über mich',
     'section.skills': 'Fähigkeiten',
     'section.projects': 'Projekte',

@@ -39,20 +39,20 @@ const otherLangHref = getRelativeLocaleUrl(otherLang, restOfPath)
         {t('nav.timeline')}
       </HeaderLink>
 
-      <div class="flex items-center gap-x-2">
+      <div class="flex items-center divide-x divide-border overflow-hidden rounded-full border border-border">
         <a
           href={otherLangHref}
           id="langSwitch"
           data-lang={otherLang}
           aria-label={t('switcher.label')}
-          class="relative rounded-md border border-border px-2 py-1.5 text-xs font-semibold uppercase transition-all hover:bg-border after:absolute after:-inset-1 after:content-['']"
+          class="relative flex h-8 w-10 items-center justify-center text-xs font-semibold uppercase transition-all hover:bg-border after:absolute after:-inset-y-1 after:inset-x-0 after:content-['']"
         >
           {otherLang}
         </a>
 
         <button
           id="toggleDarkMode"
-          class="relative rounded-md border border-border p-1.5 transition-all hover:bg-border after:absolute after:-inset-1 after:content-['']"
+          class="relative flex h-8 w-10 items-center justify-center transition-all hover:bg-border after:absolute after:-inset-y-1 after:inset-x-0 after:content-['']"
         >
           <span class="sr-only">{t('theme.toggle')}</span>
           <svg
