@@ -5,7 +5,7 @@ type Props = {
   subTitle?: string
   dateFrom: string
   dateTo?: string
-  children: JSX.Element | JSX.Element[]
+  children: React.ReactNode
 }
 
 function getDate(dateFrom: string, dateTo?: string) {

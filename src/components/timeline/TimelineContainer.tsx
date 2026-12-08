@@ -1,5 +1,5 @@
 type Props = {
-  children: JSX.Element | JSX.Element[]
+  children: React.ReactNode
 }
 
 const TimelineContainer = ({ children }: Props) => (

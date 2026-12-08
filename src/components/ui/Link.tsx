@@ -1,6 +1,6 @@
 type Props = {
   href: string
-  children: string | JSX.Element | JSX.Element[] | '() => JSX.Element'
+  children: React.ReactNode
 }
 
 const Link = ({ href, children }: Props) => {
