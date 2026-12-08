@@ -3,10 +3,7 @@ import { defineConfig } from 'astro/config'
 
 import sitemap from '@astrojs/sitemap'
 
-import react from '@astrojs/react'
-
 import tailwindcss from '@tailwindcss/vite'
-
 
 import icon from 'astro-icon'
 
@@ -25,7 +22,6 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
   integrations: [
-    react(),
     icon(),
     sitemap({
       i18n: {

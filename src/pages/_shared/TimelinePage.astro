@@ -1,6 +1,6 @@
 ---
-import { TimelineContainer } from '@/components/timeline/TimelineContainer'
-import { TimelineEntry } from '@/components/timeline/TimelineEntry'
+import TimelineContainer from '@/components/timeline/TimelineContainer.astro'
+import TimelineEntry from '@/components/timeline/TimelineEntry.astro'
 import BulletList from '@/components/ui/BulletList.astro'
 import PhaseList from '@/components/ui/PhaseList.astro'
 import Section from '@/components/ui/Section.astro'
@@ -24,53 +24,51 @@ const content = lang === 'de' ? contentDe : contentEn
 
   <Section title={t('section.experience')}>
     <TimelineContainer>
-      {
-        content.timeline.experience.map((entry) => (
-          <TimelineEntry
-            title={entry.title}
-            subTitle={entry.subTitle}
-            dateFrom={entry.dateFrom}
-            dateTo={entry.dateTo}
-          >
-            <PhaseList phases={entry.phases} endLabel={entry.dateTo} lang={lang} />
+      {content.timeline.experience.map((entry) => (
+        <TimelineEntry
+          title={entry.title}
+          subTitle={entry.subTitle}
+          dateFrom={entry.dateFrom}
+          dateTo={entry.dateTo}
+        >
+          <PhaseList
+            phases={entry.phases}
+            endLabel={entry.dateTo}
+            lang={lang}
+          />
           <BulletList bullets={entry.bullets} lang={lang} />
-          </TimelineEntry>
-        ))
-      }
+        </TimelineEntry>
+      ))}
     </TimelineContainer>
   </Section>
 
   <Section title={t('section.internships')}>
     <TimelineContainer>
-      {
-        content.timeline.internships.map((entry) => (
-          <TimelineEntry
-            title={entry.title}
-            subTitle={entry.subTitle}
-            dateFrom={entry.dateFrom}
-            dateTo={entry.dateTo}
-          >
-            <BulletList bullets={entry.bullets} lang={lang} />
-          </TimelineEntry>
-        ))
-      }
+      {content.timeline.internships.map((entry) => (
+        <TimelineEntry
+          title={entry.title}
+          subTitle={entry.subTitle}
+          dateFrom={entry.dateFrom}
+          dateTo={entry.dateTo}
+        >
+          <BulletList bullets={entry.bullets} lang={lang} />
+        </TimelineEntry>
+      ))}
     </TimelineContainer>
   </Section>
 
   <Section title={t('section.education')}>
     <TimelineContainer>
-      {
-        content.timeline.education.map((entry) => (
-          <TimelineEntry
-            title={entry.title}
-            subTitle={entry.subTitle}
-            dateFrom={entry.dateFrom}
-            dateTo={entry.dateTo}
-          >
-            <BulletList bullets={entry.bullets} lang={lang} />
-          </TimelineEntry>
-        ))
-      }
+      {content.timeline.education.map((entry) => (
+        <TimelineEntry
+          title={entry.title}
+          subTitle={entry.subTitle}
+          dateFrom={entry.dateFrom}
+          dateTo={entry.dateTo}
+        >
+          <BulletList bullets={entry.bullets} lang={lang} />
+        </TimelineEntry>
+      ))}
     </TimelineContainer>
   </Section>
 </Base>

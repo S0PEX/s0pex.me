@@ -1,4 +1,5 @@
 ---
+import { dateRange } from '@/utils'
 import BulletList from '@/components/ui/BulletList.astro'
 import PhaseList from '@/components/ui/PhaseList.astro'
 import Section from '@/components/ui/Section.astro'
@@ -16,58 +17,45 @@ interface Props {
 const { lang } = Astro.props
 const t = useTranslations(lang)
 const content = lang === 'de' ? contentDe : contentEn
-
-function getDateRange(dateFrom: string, dateTo?: string) {
-  return dateTo ? `${dateFrom} - ${dateTo}` : dateFrom
-}
 ---
 
 <Base title="Timeline">
   <Hero />
 
   <Section title={t('section.experience')}>
-    {
-      content.timeline.experience.map((entry) => (
-        <TimelineCard
-          company={entry.subTitle}
-          title={entry.title}
-          date={getDateRange(entry.dateFrom, entry.dateTo)}
-          altText={entry.subTitle}
-        >
-          <PhaseList phases={entry.phases} endLabel={entry.dateTo} lang={lang} />
-          <BulletList bullets={entry.bullets} lang={lang} />
-        </TimelineCard>
-      ))
-    }
+    {content.timeline.experience.map((entry) => (
+      <TimelineCard
+        company={entry.subTitle}
+        title={entry.title}
+        date={dateRange(entry.dateFrom, entry.dateTo)}
+      >
+        <PhaseList phases={entry.phases} endLabel={entry.dateTo} lang={lang} />
+        <BulletList bullets={entry.bullets} lang={lang} />
+      </TimelineCard>
+    ))}
   </Section>
 
   <Section title={t('section.internships')}>
-    {
-      content.timeline.internships.map((entry) => (
-        <TimelineCard
-          company={entry.subTitle}
-          title={entry.title}
-          date={getDateRange(entry.dateFrom, entry.dateTo)}
-          altText={entry.subTitle}
-        >
-          <BulletList bullets={entry.bullets} lang={lang} />
-        </TimelineCard>
-      ))
-    }
+    {content.timeline.internships.map((entry) => (
+      <TimelineCard
+        company={entry.subTitle}
+        title={entry.title}
+        date={dateRange(entry.dateFrom, entry.dateTo)}
+      >
+        <BulletList bullets={entry.bullets} lang={lang} />
+      </TimelineCard>
+    ))}
   </Section>
 
   <Section title={t('section.education')}>
-    {
-      content.timeline.education.map((entry) => (
-        <TimelineCard
-          company={entry.subTitle}
-          title={entry.title}
-          date={getDateRange(entry.dateFrom, entry.dateTo)}
-          altText={entry.subTitle}
-        >
-          <BulletList bullets={entry.bullets} lang={lang} />
-        </TimelineCard>
-      ))
-    }
+    {content.timeline.education.map((entry) => (
+      <TimelineCard
+        company={entry.subTitle}
+        title={entry.title}
+        date={dateRange(entry.dateFrom, entry.dateTo)}
+      >
+        <BulletList bullets={entry.bullets} lang={lang} />
+      </TimelineCard>
+    ))}
   </Section>
 </Base>

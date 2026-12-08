@@ -1,4 +1,5 @@
 ---
+import { dateRange } from '@/utils'
 import { Icon } from 'astro-icon/components'
 import BulletList from '@/components/ui/BulletList.astro'
 import ProjectSkills from '@/components/ui/ProjectSkills.astro'
@@ -12,10 +13,6 @@ interface Props {
 }
 
 const { entry, lang, moreLabel } = Astro.props
-
-function getDateRange(dateFrom: string, dateTo?: string) {
-  return dateTo ? `${dateFrom} - ${dateTo}` : dateFrom
-}
 ---
 
 <div
@@ -26,46 +23,42 @@ function getDateRange(dateFrom: string, dateTo?: string) {
     <h3 class="text-lg font-semibold text-gray-900 dark:text-white">
       {entry.heading}
     </h3>
-    {
-      entry.subTitle && (
-        <p class="font-normal leading-none text-gray-500 dark:text-gray-500">
-          {entry.subTitle}
-        </p>
-      )
-    }
+    {entry.subTitle && (
+      <p class="font-normal leading-none text-gray-500 dark:text-gray-500">
+        {entry.subTitle}
+      </p>
+    )}
     <time class="text-sm font-normal leading-none text-gray-500 dark:text-gray-500">
-      {getDateRange(entry.dateFrom, entry.dateTo)}
+      {dateRange(entry.dateFrom, entry.dateTo)}
     </time>
-    {
-      entry.title && (
-        <p class="mt-1.5 text-sm italic text-foreground/80">{lang === 'de' ? `„${entry.title}“` : `“${entry.title}”`}</p>
-      )
-    }
+    {entry.title && (
+      <p class="mt-1.5 text-sm italic text-foreground/80">
+        {lang === 'de' ? `„${entry.title}“` : `“${entry.title}”`}
+      </p>
+    )}
   </div>
 
   <BulletList bullets={entry.bullets} lang={lang} />
 
   <ProjectSkills skills={entry.skills} />
 
-  {
-    entry.details.length > 0 && (
-      <details class="group border-t border-border pt-2">
-        <summary class="flex list-none items-center gap-x-1 text-sm font-medium text-foreground/80 transition-colors [&::-webkit-details-marker]:hidden hover:text-foreground">
-          <Icon
-            name="mdi:chevron-right"
-            size={16}
-            class="transition-transform duration-200 group-open:rotate-90"
-          />
-          {moreLabel}
-        </summary>
-        <div class="mt-1.5 flex flex-col gap-y-1 pl-5 text-sm text-muted-foreground">
-          {entry.details.map((paragraph) => (
-            <p>{paragraph}</p>
-          ))}
-        </div>
-      </details>
-    )
-  }
+  {entry.details.length > 0 && (
+    <details class="group border-t border-border pt-2">
+      <summary class="flex list-none items-center gap-x-1 text-sm font-medium text-foreground/80 transition-colors [&::-webkit-details-marker]:hidden hover:text-foreground">
+        <Icon
+          name="mdi:chevron-right"
+          size={16}
+          class="transition-transform duration-200 group-open:rotate-90"
+        />
+        {moreLabel}
+      </summary>
+      <div class="mt-1.5 flex flex-col gap-y-1 pl-5 text-sm text-muted-foreground">
+        {entry.details.map((paragraph) => (
+          <p>{paragraph}</p>
+        ))}
+      </div>
+    </details>
+  )}
 </div>
 
 <style>

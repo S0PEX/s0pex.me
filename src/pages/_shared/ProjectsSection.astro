@@ -20,11 +20,9 @@ const moreLabel = t('project.moreDetails')
       {t('section.projects.commercial')}
     </h3>
     <div class="flex flex-col gap-y-3">
-      {
-        content.projects.commercial.map((entry) => (
-          <ProjectEntry entry={entry} lang={lang} moreLabel={moreLabel} />
-        ))
-      }
+      {content.projects.commercial.map((entry) => (
+        <ProjectEntry entry={entry} lang={lang} moreLabel={moreLabel} />
+      ))}
     </div>
   </div>
 
@@ -33,11 +31,9 @@ const moreLabel = t('project.moreDetails')
       {t('section.projects.nonCommercial')}
     </h3>
     <div class="flex flex-col gap-y-3">
-      {
-        content.projects.nonCommercial.map((entry) => (
-          <ProjectEntry entry={entry} lang={lang} moreLabel={moreLabel} />
-        ))
-      }
+      {content.projects.nonCommercial.map((entry) => (
+        <ProjectEntry entry={entry} lang={lang} moreLabel={moreLabel} />
+      ))}
     </div>
   </div>
 </div>

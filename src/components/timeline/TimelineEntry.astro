@@ -1,0 +1,36 @@
+---
+import { dateRange } from '@/utils'
+
+interface Props {
+  title: string
+  subTitle?: string
+  dateFrom: string
+  dateTo?: string
+}
+
+const { title, subTitle, dateFrom, dateTo } = Astro.props
+---
+
+<li class="mb-10 ms-4">
+  <div class="absolute -inset-s-1.5 mt-1.5 h-3 w-3 rounded-full border border-white bg-gray-400 dark:border-gray-900 dark:bg-gray-700"></div>
+  <time class="text-sm leading-none font-normal text-gray-500">
+    {dateRange(dateFrom, dateTo)}
+  </time>
+
+  <div class="flex flex-col rounded-lg border bg-primary-foreground p-3 shadow-xs">
+    <h3
+      class:list={[
+        'text-lg font-semibold text-gray-900 dark:text-white',
+        subTitle && 'mb-1',
+      ]}
+    >
+      {title}
+    </h3>
+    {subTitle && (
+      <p class="leading-none font-normal text-gray-500">{subTitle}</p>
+    )}
+    <div class="mb-4 text-base font-normal">
+      <slot />
+    </div>
+  </div>
+</li>

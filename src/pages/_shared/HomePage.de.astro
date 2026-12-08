@@ -1,5 +1,5 @@
 ---
-import { Link } from '@/components/ui/Link'
+import Link from '@/components/ui/Link.astro'
 import Section from '@/components/ui/Section.astro'
 import SkillLayout from '@/components/ui/SkillLayout.astro'
 import { skillGroups } from '@/i18n/content/skills'
@@ -16,35 +16,39 @@ const t = useTranslations('de')
 
   <Section title={t('section.about')}>
     <p class="text-muted-foreground text-justify">
-      Ich bin Softwareentwickler aus Köln und arbeite aktuell bei der <Link
-        href="https://infolytics.com/">Infolytics AG</Link
-      >. Meinen Bachelor und Master in Informatik habe ich an der <Link
-        href="https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bnzs/informatik-b-sc-/?lidx=1"
-        >RWTH Aachen</Link
-      > bzw. der <Link
-        href="https://cs.uni-koeln.de/en/lehre-studium/msc-informatik"
-        >Universität zu Köln</Link
-      > gemacht und den Master mit Auszeichnung abgeschlossen.
+      Ich bin Softwareentwickler aus Köln und arbeite aktuell bei der{' '}
+      <Link href="https://infolytics.com/">Infolytics AG</Link>. Meinen Bachelor
+      und Master in Informatik habe ich an der{' '}
+      <Link href="https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bnzs/informatik-b-sc-/?lidx=1">
+        RWTH Aachen
+      </Link>{' '}
+      bzw. der{' '}
+      <Link href="https://cs.uni-koeln.de/en/lehre-studium/msc-informatik">
+        Universität zu Köln
+      </Link>{' '}
+      gemacht und den Master mit Auszeichnung abgeschlossen.
     </p>
     <p class="text-muted-foreground text-justify">
       In meiner Freizeit bin ich gerne aktiv, meistens beim Badminton oder
-      Bouldern. Wann immer sich die Gelegenheit bietet, reise ich außerdem
-      gerne und gehe dabei auch tauchen.
+      Bouldern. Wann immer sich die Gelegenheit bietet, reise ich außerdem gerne
+      und gehe dabei auch tauchen.
     </p>
     <p class="text-muted-foreground text-justify">
       Auch privat beschäftige ich mich gerne mit IT. Ich arbeite an eigenen
-      Projekten, oft in Go oder Rust, die ich im Berufsalltag seltener
-      einsetze. Dazu kommen Self-Hosting und mein Homelab, und ich probiere
-      gerne neue Technologien aus.
+      Projekten, oft in Go oder Rust, die ich im Berufsalltag seltener einsetze.
+      Dazu kommen Self-Hosting und mein Homelab, und ich probiere gerne neue
+      Technologien aus.
     </p>
     <p class="text-muted-foreground text-justify">
-      Und wenn ich mal nicht unterwegs oder am Rechner bin, koche ich gerne.
-      Am liebsten Pizza.
+      Und wenn ich mal nicht unterwegs oder am Rechner bin, koche ich gerne. Am
+      liebsten Pizza.
     </p>
   </Section>
 
   <Section title={t('section.skills')}>
-    {skillGroups.map((g) => <SkillLayout title={g.title.de} skills={g.skills} />)}
+    {skillGroups.map((g) => (
+      <SkillLayout title={g.title.de} skills={g.skills} />
+    ))}
   </Section>
 
   <Section title={t('section.projects')}>

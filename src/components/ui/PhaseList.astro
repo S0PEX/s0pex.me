@@ -14,14 +14,20 @@ const toMonths = (s: string) => {
   const [m, y] = s.split('/').map(Number)
   return y * 12 + m - 1
 }
-const fromMonths = (n: number) => `${String((n % 12) + 1).padStart(2, '0')}/${Math.floor(n / 12)}`
+const fromMonths = (n: number) =>
+  `${String((n % 12) + 1).padStart(2, '0')}/${Math.floor(n / 12)}`
 const until = lang === 'de' ? 'bis' : 'to'
 // shortcut: the last phase ends at build time, so the bar only grows on redeploy
 const now = new Date()
 const nowMonths = now.getFullYear() * 12 + now.getMonth()
 
 // same label = same shade; shades differ in lightness so they read without colour
-const shades = ['bg-foreground/30', 'bg-foreground', 'bg-foreground/60', 'bg-foreground/80']
+const shades = [
+  'bg-foreground/30',
+  'bg-foreground',
+  'bg-foreground/60',
+  'bg-foreground/80',
+]
 const labels = [...new Set(phases.map((p) => p.label))]
 const shadeOf = (label: string) => shades[labels.indexOf(label) % shades.length]
 
@@ -30,7 +36,10 @@ const segments = phases.map((p, i) => {
   const last = i === phases.length - 1
   return {
     ...p,
-    months: Math.max(1, (next ? toMonths(next.from) : nowMonths) - toMonths(p.from)),
+    months: Math.max(
+      1,
+      (next ? toMonths(next.from) : nowMonths) - toMonths(p.from),
+    ),
     shade: shadeOf(p.label),
     period: `${p.from} ${until} ${next ? fromMonths(toMonths(next.from) - 1) : endLabel}`,
     // keep the tooltip inside the card at both ends
@@ -42,39 +51,42 @@ const total = segments.reduce((n, s) => n + s.months, 0)
 const labelled = (months: number) => months / total >= 0.08
 ---
 
-{
-  phases.length > 0 && (
-    <div class="mb-3 mt-2">
-      <div class="group/bar flex gap-x-[3px]" aria-hidden="true">
-        {segments.map((s) => (
-          <div class="group/seg relative min-w-0 cursor-default pt-1.5" style={`flex: ${s.months} 1 0`}>
-            <div
-              class={`h-2 ${s.shade} transition-all duration-150 group-first/seg:rounded-l group-last/seg:rounded-r group-hover/bar:opacity-30 group-hover/seg:opacity-100! group-hover/seg:scale-y-150`}
-            />
-            <div class="mt-2 flex flex-col text-xs leading-tight transition-opacity duration-150 group-hover/bar:opacity-40 group-hover/seg:opacity-100!">
-              {labelled(s.months) ? (
-                <>
-                  <span class="truncate font-medium">{s.label}</span>
-                  <span class="tabular-nums text-muted-foreground">{s.from}</span>
-                </>
-              ) : (
-                <span>&nbsp;</span>
-              )}
-            </div>
-            <div
-              class={`pointer-events-none absolute bottom-full z-10 mb-1 whitespace-nowrap rounded-md border border-border bg-background px-2 py-1 text-xs opacity-0 shadow-xs transition-opacity duration-150 group-hover/seg:opacity-100 ${s.align}`}
-            >
-              <span class="font-medium">{s.label}</span>
-              <span class="text-muted-foreground"> · {s.period}</span>
-            </div>
+{phases.length > 0 && (
+  <div class="mb-3 mt-2">
+    <div class="group/bar flex gap-x-[3px]" aria-hidden="true">
+      {segments.map((s) => (
+        <div
+          class="group/seg relative min-w-0 cursor-default pt-1.5"
+          style={`flex: ${s.months} 1 0`}
+        >
+          <div
+            class={`h-2 ${s.shade} transition-all duration-150 group-first/seg:rounded-l group-last/seg:rounded-r group-hover/bar:opacity-30 group-hover/seg:opacity-100! group-hover/seg:scale-y-150`}
+          />
+          <div class="mt-2 flex flex-col text-xs leading-tight transition-opacity duration-150 group-hover/bar:opacity-40 group-hover/seg:opacity-100!">
+            {labelled(s.months) ? (
+              <>
+                <span class="truncate font-medium">{s.label}</span>
+                <span class="tabular-nums text-muted-foreground">{s.from}</span>
+              </>
+            ) : (
+              <span>&nbsp;</span>
+            )}
           </div>
-        ))}
-      </div>
-      <ol class="sr-only">
-        {phases.map((p) => (
-          <li>{p.from} {p.label}</li>
-        ))}
-      </ol>
+          <div
+            class={`pointer-events-none absolute bottom-full z-10 mb-1 whitespace-nowrap rounded-md border border-border bg-background px-2 py-1 text-xs opacity-0 shadow-xs transition-opacity duration-150 group-hover/seg:opacity-100 ${s.align}`}
+          >
+            <span class="font-medium">{s.label}</span>
+            <span class="text-muted-foreground"> · {s.period}</span>
+          </div>
+        </div>
+      ))}
     </div>
-  )
-}
+    <ol class="sr-only">
+      {phases.map((p) => (
+        <li>
+          {p.from} {p.label}
+        </li>
+      ))}
+    </ol>
+  </div>
+)}

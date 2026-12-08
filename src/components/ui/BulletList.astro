@@ -15,28 +15,30 @@ const { bullets, lang, class: className } = Astro.props
 ---
 
 <ul class={cn('ml-4 list-disc text-muted-foreground', className)}>
-  {
-    bullets.map((bullet) => (
-      <li>
-        {bullet.map((part) => {
-          if (part.link) {
-            return (
-              <a
-                href={`${getRelativeLocaleUrl(lang, '')}#${part.link}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-dotted underline-offset-2 hover:text-foreground"
-              >
-                {part.text}
-                <Icon name="mdi:open-in-new" size={12} class="inline-block align-middle" />
-              </a>
-            )
-          }
-          if (part.strong) return <strong>{part.text}</strong>
-          if (part.italic) return <em>{part.text}</em>
-          return part.text
-        })}
-      </li>
-    ))
-  }
+  {bullets.map((bullet) => (
+    <li>
+      {bullet.map((part) => {
+        if (part.link) {
+          return (
+            <a
+              href={`${getRelativeLocaleUrl(lang, '')}#${part.link}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-dotted underline-offset-2 hover:text-foreground"
+            >
+              {part.text}
+              <Icon
+                name="mdi:open-in-new"
+                size={12}
+                class="inline-block align-middle"
+              />
+            </a>
+          )
+        }
+        if (part.strong) return <strong>{part.text}</strong>
+        if (part.italic) return <em>{part.text}</em>
+        return part.text
+      })}
+    </li>
+  ))}
 </ul>

@@ -6,7 +6,15 @@ export const skillGroups = [
   },
   {
     title: { de: 'Backend', en: 'Backend' },
-    skills: ['Spring Boot', 'Quarkus', 'Jetty', 'Jersey', 'NestJS', 'ASP.NET Core', 'Boost.Asio (C++)'],
+    skills: [
+      'Spring Boot',
+      'Quarkus',
+      'Jetty',
+      'Jersey',
+      'NestJS',
+      'ASP.NET Core',
+      'Boost.Asio (C++)',
+    ],
   },
   {
     title: { de: 'Schnittstellen & Protokolle', en: 'APIs & Protocols' },
@@ -18,11 +26,28 @@ export const skillGroups = [
   },
   {
     title: { de: 'Datenbanken & Persistenz', en: 'Databases & Persistence' },
-    skills: ['PostgreSQL', 'Oracle', 'SAP MaxDB', 'MySQL/MariaDB', 'SQL', 'JPA/Hibernate', 'Flyway'],
+    skills: [
+      'PostgreSQL',
+      'Oracle',
+      'SAP MaxDB',
+      'MySQL/MariaDB',
+      'SQL',
+      'JPA/Hibernate',
+      'Flyway',
+    ],
   },
   {
     title: { de: 'Infrastruktur', en: 'Infrastructure' },
-    skills: ['Linux', 'Ansible', 'Proxmox', 'Docker', 'Kubernetes/OpenShift', 'Helm', 'Slurm', 'Oracle Cloud (OCI)'],
+    skills: [
+      'Linux',
+      'Ansible',
+      'Proxmox',
+      'Docker',
+      'Kubernetes/OpenShift',
+      'Helm',
+      'Slurm',
+      'Oracle Cloud (OCI)',
+    ],
   },
   {
     title: { de: 'CI/CD & GitOps', en: 'CI/CD & GitOps' },

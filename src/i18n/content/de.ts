@@ -23,16 +23,32 @@ export const content: SiteContent = {
         bullets: [
           [
             { text: 'Projekte: ', strong: true },
-            { text: 'Sensordatenplattform WiValdi', link: 'wind-energy-platform' },
+            {
+              text: 'Sensordatenplattform WiValdi',
+              link: 'wind-energy-platform',
+            },
             { text: ', ' },
-            { text: 'Fachanwendung für die öffentliche Verwaltung', link: 'public-sector-platform' },
+            {
+              text: 'Fachanwendung für die öffentliche Verwaltung',
+              link: 'public-sector-platform',
+            },
             { text: ', ' },
             { text: 'Dokumentenarchiv', link: 'logistics-project' },
           ],
-          [{ text: 'Erstellung technischer Aufwandsschätzungen für die Angebotskalkulation' }],
-          [{ text: 'Anforderungsworkshops und Anwenderschulungen mit Kunden und Endnutzern' }],
           [
-            { text: 'Konzeption, Implementierung und Wartung von RESTful-Microservices auf Basis von ' },
+            {
+              text: 'Erstellung technischer Aufwandsschätzungen für die Angebotskalkulation',
+            },
+          ],
+          [
+            {
+              text: 'Anforderungsworkshops und Anwenderschulungen mit Kunden und Endnutzern',
+            },
+          ],
+          [
+            {
+              text: 'Konzeption, Implementierung und Wartung von RESTful-Microservices auf Basis von ',
+            },
             { text: 'Java', italic: true },
             { text: ', ' },
             { text: 'Spring Boot', italic: true },
@@ -42,12 +58,20 @@ export const content: SiteContent = {
           [
             { text: 'Entwicklung von Webanwendungen mit ' },
             { text: 'Angular', italic: true },
-            { text: ': Geschäftsprozesse, Eingabemasken und wiederverwendbare Komponenten' },
+            {
+              text: ': Geschäftsprozesse, Eingabemasken und wiederverwendbare Komponenten',
+            },
           ],
           [{ text: 'Anbindung von Drittanbieter-APIs und externen Diensten' }],
-          [{ text: 'Analyse und Neugestaltung bestehender Workflows bei der Migration von Altsystemen' }],
           [
-            { text: 'Entwicklung verteilter C++-Backends mit asynchroner Netzwerk-I/O (' },
+            {
+              text: 'Analyse und Neugestaltung bestehender Workflows bei der Migration von Altsystemen',
+            },
+          ],
+          [
+            {
+              text: 'Entwicklung verteilter C++-Backends mit asynchroner Netzwerk-I/O (',
+            },
             { text: 'Boost.Asio', italic: true },
             { text: ') und Datenbankanbindung (' },
             { text: 'unixODBC', italic: true },
@@ -69,14 +93,19 @@ export const content: SiteContent = {
             { text: ' und deren Konfiguration mit ' },
             { text: 'Ansible', italic: true },
           ],
-          [{ text: 'Mentoring von Auszubildenden sowie Einarbeitung und Betreuung neuer Mitarbeiter' }],
+          [
+            {
+              text: 'Mentoring von Auszubildenden sowie Einarbeitung und Betreuung neuer Mitarbeiter',
+            },
+          ],
         ],
       },
     ],
     internships: [
       {
         title: 'Masterarbeit',
-        subTitle: 'Deutsches Zentrum für Luft- und Raumfahrt (DLR) · Institut für Softwaretechnologie, Köln',
+        subTitle:
+          'Deutsches Zentrum für Luft- und Raumfahrt (DLR) · Institut für Softwaretechnologie, Köln',
         dateFrom: 'April 2025',
         dateTo: 'Dezember 2025',
         bullets: [
@@ -92,10 +121,26 @@ export const content: SiteContent = {
               text: 'Konzeption eines Frameworks für die plattformunabhängige Ausführung von Forschungssoftware über eine einheitliche REST-API',
             },
           ],
-          [{ text: 'Entwicklung eines zentralen Koordinators mit Tool-Registry und Job-Steuerung (Kotlin, Quarkus)' }],
-          [{ text: 'Entwicklung von Execution-Agents mit Plattformadaptern für Windows, Linux, Kubernetes und Slurm (Go)' }],
-          [{ text: 'Pilotbetrieb in einem weiteren DLR-Projekt sowie Weiterentwicklung durch das DLR' }],
-          [{ text: 'Veröffentlichung der Ergebnisse als wissenschaftliches Paper (in Vorbereitung)' }],
+          [
+            {
+              text: 'Entwicklung eines zentralen Koordinators mit Tool-Registry und Job-Steuerung (Kotlin, Quarkus)',
+            },
+          ],
+          [
+            {
+              text: 'Entwicklung von Execution-Agents mit Plattformadaptern für Windows, Linux, Kubernetes und Slurm (Go)',
+            },
+          ],
+          [
+            {
+              text: 'Pilotbetrieb in einem weiteren DLR-Projekt sowie Weiterentwicklung durch das DLR',
+            },
+          ],
+          [
+            {
+              text: 'Veröffentlichung der Ergebnisse als wissenschaftliches Paper (in Vorbereitung)',
+            },
+          ],
         ],
       },
       {
@@ -116,9 +161,21 @@ export const content: SiteContent = {
               text: 'Überführung einer bestehenden Pipeline für automatisiertes maschinelles Lernen (AutoML) in die Cloud. Nach Abgabe der Arbeit (09/2022) nebenberufliche Mitarbeit bis Projektende',
             },
           ],
-          [{ text: 'Konzeption und Bereitstellung einer AutoML-Cloud-Architektur auf Kubernetes (Oracle Cloud)' }],
-          [{ text: 'Umsetzung eines Backend-Prototyps (NestJS) für Pipeline-Ausführung und Labeling' }],
-          [{ text: 'Entwicklung eines Demonstrators (React, ASP.NET Core) zur Verwaltung von Forschungsdaten' }],
+          [
+            {
+              text: 'Konzeption und Bereitstellung einer AutoML-Cloud-Architektur auf Kubernetes (Oracle Cloud)',
+            },
+          ],
+          [
+            {
+              text: 'Umsetzung eines Backend-Prototyps (NestJS) für Pipeline-Ausführung und Labeling',
+            },
+          ],
+          [
+            {
+              text: 'Entwicklung eines Demonstrators (React, ASP.NET Core) zur Verwaltung von Forschungsdaten',
+            },
+          ],
         ],
       },
       {
@@ -130,7 +187,9 @@ export const content: SiteContent = {
           [
             { text: 'Mitarbeit an der ' },
             { text: 'Sensordatenplattform', link: 'wind-energy-platform' },
-            { text: ' des Verbundprojekts DFWind (Deutsche Forschungsplattform für Windenergie), Phase 2' },
+            {
+              text: ' des Verbundprojekts DFWind (Deutsche Forschungsplattform für Windenergie), Phase 2',
+            },
           ],
           [
             { text: 'Implementierung eines binären Netzwerkprotokolls als ' },
@@ -143,7 +202,9 @@ export const content: SiteContent = {
             { text: ') als Datenquelle für Plattformtests' },
           ],
           [
-            { text: 'Mitentwicklung einer Full-Stack-Anwendung zur Sensorverwaltung, u. a. der REST-Schnittstellen (' },
+            {
+              text: 'Mitentwicklung einer Full-Stack-Anwendung zur Sensorverwaltung, u. a. der REST-Schnittstellen (',
+            },
             { text: 'Jersey', italic: true },
             { text: ', ' },
             { text: 'Jetty', italic: true },
@@ -159,12 +220,18 @@ export const content: SiteContent = {
         dateFrom: 'April 2023',
         dateTo: 'Dezember 2025',
         bullets: [
-          [{ text: 'Schwerpunkt: ', strong: true }, { text: 'Entwicklung softwareintensiver Systeme' }],
+          [
+            { text: 'Schwerpunkt: ', strong: true },
+            { text: 'Entwicklung softwareintensiver Systeme' },
+          ],
           [
             { text: 'Ergänzungsbereich: ', strong: true },
             { text: 'Wissenschaftliches Rechnen und Hochleistungsrechnen' },
           ],
-          [{ text: 'Anwendungsfeld: ', strong: true }, { text: 'Digital Humanities' }],
+          [
+            { text: 'Anwendungsfeld: ', strong: true },
+            { text: 'Digital Humanities' },
+          ],
         ],
       },
       {
@@ -177,16 +244,23 @@ export const content: SiteContent = {
             { text: 'Wahlbereiche: ', strong: true },
             { text: 'Softwareentwicklung, Systemdesign, Internettechnologien' },
           ],
-          [{ text: 'Anwendungsfach: ', strong: true }, { text: 'Betriebswirtschaftslehre' }],
+          [
+            { text: 'Anwendungsfach: ', strong: true },
+            { text: 'Betriebswirtschaftslehre' },
+          ],
         ],
       },
       {
-        title: 'Informationstechnischer Assistent mit allgemeiner Hochschulreife',
+        title:
+          'Informationstechnischer Assistent mit allgemeiner Hochschulreife',
         subTitle: 'Georg-Simon-Ohm-Berufskolleg, Köln',
         dateFrom: 'August 2015',
         dateTo: 'Juni 2018',
         bullets: [
-          [{ text: 'Leistungskurse: ', strong: true }, { text: 'Mathematik und Technische Informatik' }],
+          [
+            { text: 'Leistungskurse: ', strong: true },
+            { text: 'Mathematik und Technische Informatik' },
+          ],
         ],
       },
     ],
@@ -196,24 +270,37 @@ export const content: SiteContent = {
       {
         slug: 'master-thesis',
         heading: 'Masterarbeit: Framework für heterogene Ausführungsumgebungen',
-        subTitle: 'Deutsches Zentrum für Luft- und Raumfahrt (DLR) · Institut für Softwaretechnologie',
+        subTitle:
+          'Deutsches Zentrum für Luft- und Raumfahrt (DLR) · Institut für Softwaretechnologie',
         dateFrom: 'April 2025',
         dateTo: 'Dezember 2025',
         bullets: [
           [
-            { text: 'Entwicklung eines zentralen Koordinators mit Tool-Registry und Job-Steuerung (' },
+            {
+              text: 'Entwicklung eines zentralen Koordinators mit Tool-Registry und Job-Steuerung (',
+            },
             { text: 'Kotlin', italic: true },
             { text: ', ' },
             { text: 'Quarkus', italic: true },
             { text: ')' },
           ],
           [
-            { text: 'Entwicklung von Execution-Agents mit Plattformadaptern für Windows, Linux, Kubernetes und Slurm (' },
+            {
+              text: 'Entwicklung von Execution-Agents mit Plattformadaptern für Windows, Linux, Kubernetes und Slurm (',
+            },
             { text: 'Go', italic: true },
             { text: ')' },
           ],
-          [{ text: 'Pilotbetrieb in einem weiteren DLR-Projekt sowie Weiterentwicklung durch das DLR' }],
-          [{ text: 'Veröffentlichung der Ergebnisse als wissenschaftliches Paper (in Vorbereitung)' }],
+          [
+            {
+              text: 'Pilotbetrieb in einem weiteren DLR-Projekt sowie Weiterentwicklung durch das DLR',
+            },
+          ],
+          [
+            {
+              text: 'Veröffentlichung der Ergebnisse als wissenschaftliches Paper (in Vorbereitung)',
+            },
+          ],
         ],
         title:
           'A Unifying Framework for Provisioning and Executing Computational Tools across Heterogeneous Computing Environments',
@@ -233,7 +320,9 @@ export const content: SiteContent = {
         dateTo: 'November 2022',
         bullets: [
           [
-            { text: 'Konzeption und Bereitstellung einer AutoML-Cloud-Architektur auf ' },
+            {
+              text: 'Konzeption und Bereitstellung einer AutoML-Cloud-Architektur auf ',
+            },
             { text: 'Kubernetes', italic: true },
             { text: ' (' },
             { text: 'Oracle Cloud', italic: true },
@@ -252,25 +341,37 @@ export const content: SiteContent = {
             { text: ') zur Verwaltung von Forschungsdaten' },
           ],
         ],
-        title: 'Development and Deployment of a Cloud-Based System Architecture for Domain-Specific AutoML Systems',
+        title:
+          'Development and Deployment of a Cloud-Based System Architecture for Domain-Specific AutoML Systems',
         details: [
           'Im Forschungsprojekt AIxCell am Fraunhofer IPT lief die Pipeline für automatisiertes maschinelles Lernen (AutoML) nur lokal. Sie ließ sich deshalb schlecht skalieren, und andere Projektpartner konnten sie kaum nutzen.',
           'Nach einer Analyse der bestehenden lokalen Umgebung habe ich eine Cloud-Architektur entworfen und auf Kubernetes in der Oracle Cloud (OKE) bereitgestellt, in der die ML-Pipelines als Kubernetes-Tasks laufen.',
           'Dazu habe ich einen Backend-Prototyp mit NestJS entwickelt, über den sich Pipelines starten und überwachen lassen und der die Ergebnisse an das Frontend zurückmeldet. Die bestehende React-Anwendung habe ich um Bild-Upload und Bildannotation über Label Studio erweitert. Außerdem entstand ein Demonstrator mit React und ASP.NET Core zur Verwaltung von Forschungsdaten.',
           'Nach Abgabe der Arbeit (09/2022) habe ich bis zum Projektende nebenberuflich weiter mitgearbeitet.',
         ],
-        skills: ['Kubernetes', 'Oracle Cloud (OCI)', 'NestJS', 'React', 'ASP.NET Core'],
+        skills: [
+          'Kubernetes',
+          'Oracle Cloud (OCI)',
+          'NestJS',
+          'React',
+          'ASP.NET Core',
+        ],
       },
     ],
     commercial: [
       {
         slug: 'wind-energy-platform',
-        heading: 'Sensordatenplattform für den Forschungspark Windenergie WiValdi',
+        heading:
+          'Sensordatenplattform für den Forschungspark Windenergie WiValdi',
         subTitle: 'Infolytics AG · Auftraggeber: DLR, Verbundprojekt DFWind',
         dateFrom: 'Juli 2018',
         dateTo: 'Heute',
         bullets: [
-          [{ text: 'Übernahme der technischen Gesamtverantwortung für Weiterentwicklung und Support der Plattform seit 01/2026' }],
+          [
+            {
+              text: 'Übernahme der technischen Gesamtverantwortung für Weiterentwicklung und Support der Plattform seit 01/2026',
+            },
+          ],
           [
             { text: 'Umstellung der Datenhaltung von ' },
             { text: 'SAP MaxDB', italic: true },
@@ -279,14 +380,24 @@ export const content: SiteContent = {
             { text: ', inkl. Migration mehrerer Milliarden Datensätze' },
           ],
           [
-            { text: 'Schrittweise Modernisierung zweier Legacy-Webanwendungen von ' },
+            {
+              text: 'Schrittweise Modernisierung zweier Legacy-Webanwendungen von ',
+            },
             { text: 'jQuery', italic: true },
             { text: ' auf ' },
             { text: 'Angular 21', italic: true },
             { text: ' ohne Betriebsunterbrechung' },
           ],
-          [{ text: 'Beschleunigung von Aggregation und Export um mehr als Faktor 4 durch asynchrones Prefetching und Multithreading' }],
-          [{ text: 'Analyse und Behebung schwer reproduzierbarer Speicherlecks und Netzwerkprotokollfehler im Produktivbetrieb' }],
+          [
+            {
+              text: 'Beschleunigung von Aggregation und Export um mehr als Faktor 4 durch asynchrones Prefetching und Multithreading',
+            },
+          ],
+          [
+            {
+              text: 'Analyse und Behebung schwer reproduzierbarer Speicherlecks und Netzwerkprotokollfehler im Produktivbetrieb',
+            },
+          ],
         ],
         details: [
           'Verteilte Datenplattform zur Erfassung, Speicherung und Auswertung der Messdaten von über 2.000 Sensoren.',
@@ -314,7 +425,11 @@ export const content: SiteContent = {
         dateFrom: 'November 2025',
         dateTo: 'Heute',
         bullets: [
-          [{ text: 'Eigenverantwortliche Konzeption und Umsetzung zweier neuer Fachmodule (Microservices)' }],
+          [
+            {
+              text: 'Eigenverantwortliche Konzeption und Umsetzung zweier neuer Fachmodule (Microservices)',
+            },
+          ],
           [
             { text: 'Pflege des GitOps-Deployments (' },
             { text: 'Argo CD', italic: true },
@@ -323,19 +438,33 @@ export const content: SiteContent = {
             { text: ') auf ' },
             { text: 'OpenShift', italic: true },
           ],
-          [{ text: 'Iterative Anforderungserhebung mit Auftraggebern und Sachbearbeitern in zweiwöchigen Sprints' }],
-          [{ text: 'Entwurf und Umsetzung des rollen- und gruppenbasierten Berechtigungsmodells der Fachmodule' }],
+          [
+            {
+              text: 'Iterative Anforderungserhebung mit Auftraggebern und Sachbearbeitern in zweiwöchigen Sprints',
+            },
+          ],
+          [
+            {
+              text: 'Entwurf und Umsetzung des rollen- und gruppenbasierten Berechtigungsmodells der Fachmodule',
+            },
+          ],
           [
             { text: 'Anbindung von ' },
             { text: 'FIT-Connect', italic: true },
-            { text: ' für Anträge nach dem Onlinezugangsgesetz (OZG) in Abstimmung mit den Dienstanbietern' },
+            {
+              text: ' für Anträge nach dem Onlinezugangsgesetz (OZG) in Abstimmung mit den Dienstanbietern',
+            },
           ],
           [
-            { text: 'Aufbau automatisierter Integrationstests gegen containerisierte Datenbanken mit ' },
+            {
+              text: 'Aufbau automatisierter Integrationstests gegen containerisierte Datenbanken mit ',
+            },
             { text: 'Testcontainers', italic: true },
           ],
         ],
-        details: ['Ablösung eines Oracle-Forms-Systems durch eine Webanwendung zur Antragsbearbeitung.'],
+        details: [
+          'Ablösung eines Oracle-Forms-Systems durch eine Webanwendung zur Antragsbearbeitung.',
+        ],
         skills: [
           'Java 21',
           'Spring Boot 3',
@@ -355,7 +484,8 @@ export const content: SiteContent = {
       {
         slug: 'logistics-project',
         heading: 'Dokumentenarchiv',
-        subTitle: 'Infolytics AG · Auftraggeber: internationaler Logistikdienstleister',
+        subTitle:
+          'Infolytics AG · Auftraggeber: internationaler Logistikdienstleister',
         dateFrom: 'August 2023',
         dateTo: 'Dezember 2024',
         bullets: [
@@ -371,15 +501,26 @@ export const content: SiteContent = {
             { text: 'Microsoft Entra ID', italic: true },
           ],
           [
-            { text: 'Aufbau einer automatisierten Qualitätssicherung: Pre-Commit-Hooks (' },
+            {
+              text: 'Aufbau einer automatisierten Qualitätssicherung: Pre-Commit-Hooks (',
+            },
             { text: 'Husky', italic: true },
             { text: '), CI-Pipeline, ' },
             { text: 'Playwright', italic: true },
             { text: '-Regressionstests' },
           ],
         ],
-        details: ['Kundenportal zur Einlagerung, Verwaltung und Anforderung von Dokumenten.'],
-        skills: ['Angular 17', 'NgRx', 'Playwright', 'Husky', 'Entra ID', 'OIDC'],
+        details: [
+          'Kundenportal zur Einlagerung, Verwaltung und Anforderung von Dokumenten.',
+        ],
+        skills: [
+          'Angular 17',
+          'NgRx',
+          'Playwright',
+          'Husky',
+          'Entra ID',
+          'OIDC',
+        ],
       },
     ],
   },

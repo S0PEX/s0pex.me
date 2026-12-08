@@ -1,5 +1,5 @@
 ---
-import { Link } from '@/components/ui/Link'
+import Link from '@/components/ui/Link.astro'
 import Section from '@/components/ui/Section.astro'
 import SkillLayout from '@/components/ui/SkillLayout.astro'
 import Base from '@/layouts/Base.astro'
@@ -16,26 +16,27 @@ const t = useTranslations('en')
 
   <Section title={t('section.about')}>
     <p class="text-muted-foreground text-justify">
-      I'm a software developer based in Cologne and currently work at <Link
-        href="https://infolytics.com/">Infolytics AG</Link
-      >. I hold a bachelor's and master's degree in computer science from <Link
-        href="https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bnzs/informatik-b-sc-/?lidx=1"
-        >RWTH Aachen</Link
-      > and the <Link
-        href="https://cs.uni-koeln.de/en/lehre-studium/msc-informatik"
-        >University of Cologne</Link
-      > respectively, graduating the latter with honors.
+      I'm a software developer based in Cologne and currently work at{' '}
+      <Link href="https://infolytics.com/">Infolytics AG</Link>. I hold a
+      bachelor's and master's degree in computer science from{' '}
+      <Link href="https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bnzs/informatik-b-sc-/?lidx=1">
+        RWTH Aachen
+      </Link>{' '}
+      and the{' '}
+      <Link href="https://cs.uni-koeln.de/en/lehre-studium/msc-informatik">
+        University of Cologne
+      </Link>{' '}
+      respectively, graduating the latter with honors.
     </p>
     <p class="text-muted-foreground text-justify">
       In my free time I like to stay active, mostly playing badminton or
-      bouldering. Whenever the opportunity arises, I also enjoy traveling and
-      go scuba diving along the way.
+      bouldering. Whenever the opportunity arises, I also enjoy traveling and go
+      scuba diving along the way.
     </p>
     <p class="text-muted-foreground text-justify">
       I spend a good part of my free time on IT as well. I work on my own
-      projects, often in Go or Rust, which I rarely use at my job. I also
-      run a homelab, self-host a few services and like trying out new
-      technologies.
+      projects, often in Go or Rust, which I rarely use at my job. I also run a
+      homelab, self-host a few services and like trying out new technologies.
     </p>
     <p class="text-muted-foreground text-justify">
       And when I'm not out and about or at my computer, I like to cook. Pizza
@@ -44,7 +45,9 @@ const t = useTranslations('en')
   </Section>
 
   <Section title={t('section.skills')}>
-    {skillGroups.map((g) => <SkillLayout title={g.title.en} skills={g.skills} />)}
+    {skillGroups.map((g) => (
+      <SkillLayout title={g.title.en} skills={g.skills} />
+    ))}
   </Section>
 
   <Section title={t('section.projects')}>
