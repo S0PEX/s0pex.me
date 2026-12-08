@@ -19,6 +19,7 @@ export const ui = {
     'project.moreDetails': 'More details',
     'footer.rights': 'All rights reserved.',
     'switcher.label': 'Switch language',
+    'theme.toggle': 'Toggle dark mode',
   },
   de: {
     'nav.home': 'Startseite',
@@ -36,5 +37,6 @@ export const ui = {
     'project.moreDetails': 'Mehr erfahren',
     'footer.rights': 'Alle Rechte vorbehalten.',
     'switcher.label': 'Sprache wechseln',
+    'theme.toggle': 'Dunkelmodus umschalten',
   },
 } as const

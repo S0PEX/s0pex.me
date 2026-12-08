@@ -22,15 +22,14 @@ const { bullets, lang, class: className } = Astro.props
           return (
             <a
               href={`${getRelativeLocaleUrl(lang, '')}#${part.link}`}
-              target="_blank"
-              rel="noopener noreferrer"
               class="underline decoration-dotted underline-offset-2 hover:text-foreground"
             >
               {part.text}
               <Icon
-                name="mdi:open-in-new"
+                name="mdi:arrow-bottom-right"
                 size={12}
-                class="inline-block align-middle"
+                class="ml-0.5 inline-block align-middle"
+                aria-hidden="true"
               />
             </a>
           )

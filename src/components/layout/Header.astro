@@ -44,16 +44,16 @@ const otherLangHref = getRelativeLocaleUrl(otherLang, restOfPath)
         id="langSwitch"
         data-lang={otherLang}
         aria-label={t('switcher.label')}
-        class="relative rounded-md border border-border px-2 py-1.5 text-xs font-semibold uppercase transition-all hover:bg-border"
+        class="relative inline-flex size-11 items-center justify-center rounded-md border border-border text-xs font-semibold uppercase transition-all hover:bg-border"
       >
         {otherLang}
       </a>
 
       <button
         id="toggleDarkMode"
-        class="relative rounded-md border border-border p-1.5 transition-all hover:bg-border"
+        class="relative inline-flex size-11 items-center justify-center rounded-md border border-border transition-all hover:bg-border"
       >
-        <span class="sr-only">Dark Theme</span>
+        <span class="sr-only">{t('theme.toggle')}</span>
         <svg
           xmlns="http://www.w3.org/2000/svg"
           width="32"

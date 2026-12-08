@@ -24,11 +24,11 @@ const { entry, lang, moreLabel } = Astro.props
       {entry.heading}
     </h3>
     {entry.subTitle && (
-      <p class="font-normal leading-none text-gray-500 dark:text-gray-500">
+      <p class="font-normal leading-none text-muted-foreground">
         {entry.subTitle}
       </p>
     )}
-    <time class="text-sm font-normal leading-none text-gray-500 dark:text-gray-500">
+    <time class="text-sm font-normal leading-none text-muted-foreground">
       {dateRange(entry.dateFrom, entry.dateTo)}
     </time>
     {entry.title && (
