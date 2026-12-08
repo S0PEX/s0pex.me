@@ -94,6 +94,11 @@ export const content: SiteContent = {
               text: 'Mentoring of apprentices as well as onboarding and supporting new employees',
             },
           ],
+          [
+            {
+              text: 'Go-to person for agentic coding: internal workshops and building skills, agents and AGENTS.md files',
+            },
+          ],
         ],
       },
     ],
@@ -429,6 +434,15 @@ export const content: SiteContent = {
           [
             {
               text: 'Independent design and implementation of two new business modules (microservices)',
+            },
+          ],
+          [
+            {
+              text: 'Agentic coding with ',
+            },
+            { text: 'Claude Code', italic: true },
+            {
+              text: ' across frontend and backend, plus AI code reviews in the CI/CD pipeline',
             },
           ],
           [

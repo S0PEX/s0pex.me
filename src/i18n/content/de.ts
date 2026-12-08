@@ -98,6 +98,11 @@ export const content: SiteContent = {
               text: 'Mentoring von Auszubildenden sowie Einarbeitung und Betreuung neuer Mitarbeiter',
             },
           ],
+          [
+            {
+              text: 'Ansprechpartner für Agentic Coding: interne Workshops sowie Erstellung von Skills, Agents und AGENTS.md',
+            },
+          ],
         ],
       },
     ],
@@ -428,6 +433,15 @@ export const content: SiteContent = {
           [
             {
               text: 'Eigenverantwortliche Konzeption und Umsetzung zweier neuer Fachmodule (Microservices)',
+            },
+          ],
+          [
+            {
+              text: 'Einsatz von Agentic Coding mit ',
+            },
+            { text: 'Claude Code', italic: true },
+            {
+              text: ' in Frontend und Backend sowie KI-Code-Reviews in der CI/CD-Pipeline',
             },
           ],
           [

@@ -57,4 +57,14 @@ export const skillGroups = [
     title: { de: 'Test & Analyse', en: 'Testing & Analysis' },
     skills: ['JUnit', 'Testcontainers', 'Playwright', 'Valgrind', 'Wireshark'],
   },
+  {
+    title: { de: 'Agentic Coding', en: 'Agentic Coding' },
+    skills: [
+      'Claude Code',
+      'Codex',
+      'Agent Skills (Ponytail, Superpowers, Impeccable)',
+      'MCP',
+      'Headroom',
+    ],
+  },
 ]
