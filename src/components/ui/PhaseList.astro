@@ -62,11 +62,13 @@ const labelled = (months: number) => months / total >= 0.08
           <div
             class={`h-2 ${s.shade} transition-all duration-150 motion-reduce:transition-none group-first/seg:rounded-l group-last/seg:rounded-r group-hover/bar:opacity-30 group-hover/seg:opacity-100! group-hover/seg:scale-y-150`}
           />
-          <div class="mt-2 flex flex-col text-xs leading-tight transition-opacity duration-150 group-hover/bar:opacity-40 group-hover/seg:opacity-100!">
+          <div class="mt-2 flex flex-col text-xs leading-tight group-last/seg:items-end group-last/seg:text-right transition-opacity duration-150 group-hover/bar:opacity-40 group-hover/seg:opacity-100!">
             {labelled(s.months) ? (
               <>
-                <span class="truncate font-medium">{s.label}</span>
-                <span class="tabular-nums text-muted-foreground">{s.from}</span>
+                <span class="max-w-full truncate font-medium">{s.label}</span>
+                <span class="max-w-full truncate tabular-nums text-muted-foreground">
+                  {s.from}
+                </span>
               </>
             ) : (
               <span>&nbsp;</span>

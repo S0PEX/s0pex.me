@@ -7,7 +7,7 @@ interface Props {
 const { skills, class: className } = Astro.props
 ---
 
-<ul class:list={['flex flex-wrap gap-2', className]}>
+<ul class:list={['flex flex-wrap content-start items-start gap-2', className]}>
   {skills.map((skill) => (
     <li class="rounded-xl border border-border bg-primary-foreground px-2 py-1 text-sm">
       {skill}

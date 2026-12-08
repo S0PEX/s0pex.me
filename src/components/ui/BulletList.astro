@@ -12,25 +12,57 @@ interface Props {
 }
 
 const { bullets, lang, class: className } = Astro.props
+
+// Punctuation right after a link is pulled into the link's no-wrap tail, so a
+// line never starts with ", " behind the link icon.
+const withTails = (bullet: TimelineBullet) =>
+  bullet.map((part, i) => {
+    const lead = part.link
+      ? (bullet[i + 1]?.text.match(/^[,.;:)]+/)?.[0] ?? '')
+      : ''
+    const prev = bullet[i - 1]
+    const cut =
+      !part.link && prev?.link
+        ? (part.text.match(/^[,.;:)]+/)?.[0].length ?? 0)
+        : 0
+    const text = part.text.slice(cut)
+    // the link's last word travels with the icon and its punctuation
+    const split = part.link ? text.lastIndexOf(' ') + 1 : 0
+    return {
+      ...part,
+      text,
+      head: text.slice(0, split),
+      last: text.slice(split),
+      tail: lead,
+    }
+  })
 ---
 
 <ul class={cn('ml-4 list-disc text-muted-foreground', className)}>
   {bullets.map((bullet) => (
     <li>
-      {bullet.map((part) => {
+      {withTails(bullet).map((part) => {
         if (part.link) {
           return (
             <a
               href={`${getRelativeLocaleUrl(lang, '')}#${part.link}`}
-              class="underline decoration-dotted underline-offset-2 hover:text-foreground"
+              class="hover:text-foreground"
             >
-              {part.text}
-              <Icon
-                name="mdi:arrow-bottom-right"
-                size={12}
-                class="ml-0.5 inline-block align-middle"
-                aria-hidden="true"
-              />
+              <span class="underline decoration-dotted underline-offset-2">
+                {part.head}
+              </span>
+              <span class="whitespace-nowrap">
+                <span class="underline decoration-dotted underline-offset-2">
+                  {part.last}
+                </span>
+                <Icon
+                  name="mdi:arrow-bottom-right"
+                  size={12}
+                  class="ml-0.5 inline-block align-middle"
+                  aria-hidden="true"
+                />
+                {part.tail}
+              </span>
             </a>
           )
         }
