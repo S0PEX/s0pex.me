@@ -36,6 +36,11 @@ function getDateRange(dateFrom: string, dateTo?: string) {
     <time class="text-sm font-normal leading-none text-gray-500 dark:text-gray-500">
       {getDateRange(entry.dateFrom, entry.dateTo)}
     </time>
+    {
+      entry.title && (
+        <p class="mt-1.5 text-sm italic text-foreground/80">{lang === 'de' ? `„${entry.title}“` : `“${entry.title}”`}</p>
+      )
+    }
   </div>
 
   <BulletList bullets={entry.bullets} lang={lang} />

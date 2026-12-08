@@ -1,5 +1,6 @@
 ---
 import BulletList from '@/components/ui/BulletList.astro'
+import PhaseList from '@/components/ui/PhaseList.astro'
 import Section from '@/components/ui/Section.astro'
 import TimelineCard from '@/components/ui/TimelineCard.astro'
 import Base from '@/layouts/Base.astro'
@@ -33,6 +34,7 @@ function getDateRange(dateFrom: string, dateTo?: string) {
           date={getDateRange(entry.dateFrom, entry.dateTo)}
           altText={entry.subTitle}
         >
+          <PhaseList phases={entry.phases} endLabel={entry.dateTo} lang={lang} />
           <BulletList bullets={entry.bullets} lang={lang} />
         </TimelineCard>
       ))

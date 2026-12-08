@@ -1,230 +1,170 @@
 import type { SiteContent } from './types'
 
+// Source of truth: LaTeX CV (lebenslauf/main.tex). This is a translation of de.ts, keep both in sync.
 export const content: SiteContent = {
   meta: {
     description:
-      "Passionate software developer with a master's degree in computer science from the University of Cologne, graduated with honors. " +
-      'I enjoy solving complex problems and staying active through badminton, bouldering, and climbing. ' +
-      'Discover more about my skills and experiences on my website!',
+      'Software engineer from Cologne with more than eight years of hands-on experience building web and backend applications with Java, Angular and C++ ' +
+      "for energy research, public administration and logistics. Computer science studies with a bachelor's at RWTH Aachen and a master's at the University of Cologne.",
   },
   timeline: {
     experience: [
       {
-        title: 'Software Developer',
-        subTitle: 'Infolytics AG',
-        dateFrom: 'October 2022',
-        dateTo: 'Present',
-        bullets: [
-          [
-            { text: 'Took ownership of a standalone ' },
-            { text: 'Spring Boot', italic: true },
-            { text: '/' },
-            { text: 'Angular', italic: true },
-            { text: ' microservice within a larger ' },
-            { text: 'public-sector administration platform', link: 'public-sector-platform' },
-            { text: ', working directly with the customer from requirements through delivery' },
-          ],
-          [
-            { text: 'Took on full ownership of the ' },
-            { text: 'wind-energy sensor data platform', link: 'wind-energy-platform' },
-            { text: ': migrated the frontend from legacy ' },
-            { text: 'jQuery', italic: true },
-            { text: ' to ' },
-            { text: 'Angular 21', italic: true },
-            { text: ' and the backend from ' },
-            { text: 'MaxDB', italic: true },
-            { text: ' to ' },
-            { text: 'PostgreSQL', italic: true },
-            { text: ', and handled the customer\'s ongoing feature requests and bug fixes' },
-          ],
-          [
-            { text: 'Lead frontend developer on ' },
-            { text: 'another client project', link: 'logistics-project' },
-            { text: ': set up the ' },
-            { text: 'Angular', italic: true },
-            { text: ' architecture, built reusable base components, and delegated work to a working student and an apprentice' },
-          ],
-        ],
-      },
-      {
-        title: 'Working Student in Application Development',
-        subTitle: 'Infolytics AG',
+        title: 'Software Engineer',
+        subTitle: 'Infolytics AG, Cologne',
         dateFrom: 'October 2018',
-        dateTo: 'September 2022',
+        dateTo: 'Present',
+        phases: [
+          { from: '10/2018', label: 'Working student' },
+          { from: '10/2022', label: 'Full-time' },
+          { from: '04/2023', label: "Part-time, 30 h/week (master's)" },
+          { from: '01/2026', label: 'Full-time' },
+        ],
         bullets: [
           [
-            { text: 'Primarily worked on the ' },
-            { text: 'wind-energy sensor data platform', link: 'wind-energy-platform' },
-            { text: ': backend development in ' },
-            { text: 'C++', italic: true },
-            { text: ' with ' },
-            { text: 'Boost.Asio', italic: true },
-            { text: ' and ' },
-            { text: 'unixODBC', italic: true },
-            { text: ', plus ' },
-            { text: 'jQuery', italic: true },
-            { text: ' frontend feature work and bug fixes' },
+            { text: 'Projects: ', strong: true },
+            { text: 'WiValdi sensor data platform', link: 'wind-energy-platform' },
+            { text: ', ' },
+            { text: 'public administration application', link: 'public-sector-platform' },
+            { text: ', ' },
+            { text: 'document archive', link: 'logistics-project' },
           ],
+          [{ text: 'Technical effort estimates for bid calculation' }],
+          [{ text: 'Requirements workshops and user training with customers and end users' }],
           [
-            { text: 'Contributed ' },
-            { text: 'Angular', italic: true },
-            { text: ' and ' },
-            { text: 'Spring Boot', italic: true },
-            { text: ' features across other client projects' },
-          ],
-          [
-            { text: 'Optimized a ' },
+            { text: 'Design, implementation and maintenance of RESTful microservices based on ' },
             { text: 'Java', italic: true },
-            { text: ' import pipeline by multi-threading the import and postprocessing of customer entities ingested through an external API' },
-          ],
-          [
-            { text: 'Set up ' },
-            { text: 'GitLab CI/CD', italic: true },
-            { text: ' pipelines for multiple projects' },
-          ],
-          [
-            { text: 'Provisioned VMs with ' },
-            { text: 'Proxmox', italic: true },
+            { text: ', ' },
+            { text: 'Spring Boot', italic: true },
             { text: ' and ' },
-            { text: 'Ansible', italic: true },
-            { text: ', later migrating some local development environments to ' },
-            { text: 'Docker', italic: true },
+            { text: 'Hibernate', italic: true },
           ],
           [
-            {
-              text: 'Took on general working-student tasks across the team, including bugfixing and feature requests on additional projects',
-            },
+            { text: 'Development of web applications with ' },
+            { text: 'Angular', italic: true },
+            { text: ': business processes, input forms and reusable components' },
           ],
+          [{ text: 'Integration of third-party APIs and external services' }],
+          [{ text: 'Analysis and redesign of existing workflows when migrating legacy systems' }],
+          [
+            { text: 'Development of distributed C++ backends with asynchronous network I/O (' },
+            { text: 'Boost.Asio', italic: true },
+            { text: ') and database access (' },
+            { text: 'unixODBC', italic: true },
+            { text: ')' },
+          ],
+          [
+            { text: 'Design of CI/CD pipelines (' },
+            { text: 'GitLab CI/CD', italic: true },
+            { text: '), maintenance of GitOps deployments (' },
+            { text: 'Argo CD', italic: true },
+            { text: ') on ' },
+            { text: 'Kubernetes', italic: true },
+            { text: ' and ' },
+            { text: 'OpenShift', italic: true },
+          ],
+          [
+            { text: 'Provisioning of virtual machines on ' },
+            { text: 'Proxmox', italic: true },
+            { text: ' and their configuration with ' },
+            { text: 'Ansible', italic: true },
+          ],
+          [{ text: 'Mentoring of apprentices as well as onboarding and supporting new employees' }],
         ],
       },
     ],
     internships: [
       {
-        title: 'Bachelor Thesis',
-        subTitle: 'Fraunhofer IPT',
-        dateFrom: 'March 2022',
-        dateTo: 'November 2022',
-        bullets: [
-          [
-            { text: 'Bachelor thesis as part of the ' },
-            { text: 'AIxCell project', link: 'bachelor-thesis' },
-            { text: ', focusing on the migration of an existing AutoML pipeline to the cloud' },
-          ],
-          [
-            {
-              text: 'Migration of an AutoML pipeline to a Kubernetes (K8s) cluster, optimizing scalability and resource management',
-            },
-          ],
-          [
-            {
-              text: 'Design and implementation of a backend for executing AutoML pipelines, ensuring efficient processing and seamless integration with machine learning models',
-            },
-          ],
-          [
-            {
-              text: 'Development of a robust RESTful API using NestJS to manage and monitor AutoML pipelines',
-            },
-          ],
-          [
-            {
-              text: 'Enhancement of a ReactJS based Single Page Application (SPA), optimizing the user interface and integrating AutoML workflows',
-            },
-          ],
-          [
-            { text: 'Technologies: ', strong: true },
-            { text: 'TypeScript, NestJS, Python, Podman, Argo, Oracle OKE' },
-          ],
-        ],
-      },
-      {
-        title: 'Internship',
-        subTitle: 'Infolytics AG',
-        dateFrom: 'July 2018',
-        dateTo: 'September 2018',
-        bullets: [
-          [
-            {
-              text: 'Internship as part of the training for Information Technology Assistant, gaining practical experience in software development',
-            },
-          ],
-          [
-            {
-              text: 'Implementation of a Java library for a DFWind-specific network protocol based on TCP',
-            },
-          ],
-          [
-            {
-              text: 'Development of RESTful services using Spring Boot with JPA and Hibernate',
-            },
-          ],
-          [
-            {
-              text: 'Microcontroller programming to simulate a measuring station for the DFWind project, contributing to real-time data processing and system testing.',
-            },
-          ],
-        ],
-      },
-      {
-        title: 'International Internship',
-        subTitle: 'Erasmus Internship in Marseille, France',
-        dateFrom: 'April 2017',
-        dateTo: 'April 2017',
-        bullets: [
-          [
-            {
-              text: 'Erasmus internship as part of the training for Information Technology Assistant',
-            },
-          ],
-          [
-            {
-              text: 'Soldering of SMD components, working on hardware assembly and repair',
-            },
-          ],
-          [
-            {
-              text: 'Provisioning and setup of computers for customer orders, ensuring system functionality and configuration to client specifications',
-            },
-          ],
-        ],
-      },
-    ],
-    education: [
-      {
-        title: 'Master of Science in Computer Science',
-        subTitle: 'University of Cologne',
-        dateFrom: 'April 2023',
+        title: "Master's Thesis",
+        subTitle: 'German Aerospace Center (DLR) · Institute for Software Technology, Cologne',
+        dateFrom: 'April 2025',
         dateTo: 'December 2025',
         bullets: [
-          [{ text: 'Graduated ' }, { text: 'with honors', strong: true }],
           [
-            { text: 'Thesis: ', strong: true },
+            { text: 'Title: ', strong: true },
             {
               text: 'A Unifying Framework for Provisioning and Executing Computational Tools across Heterogeneous Computing Environments',
               link: 'master-thesis',
             },
           ],
           [
-            { text: 'Focus Area: ', strong: true },
             {
-              text: 'Development of Software-Intensive Systems, with emphasis on scalable architectures and cloud-native applications',
+              text: 'Design of a framework for platform-independent execution of research software via a unified REST API',
+            },
+          ],
+          [{ text: 'Development of a central coordinator with tool registry and job control (Kotlin, Quarkus)' }],
+          [{ text: 'Development of execution agents with platform adapters for Windows, Linux, Kubernetes and Slurm (Go)' }],
+          [{ text: 'Pilot operation in another DLR project and further development by DLR' }],
+          [{ text: 'Publication of the results as a scientific paper (in preparation)' }],
+        ],
+      },
+      {
+        title: "Bachelor's Thesis in the AIxCell Research Project",
+        subTitle: 'Fraunhofer IPT, Aachen',
+        dateFrom: 'March 2022',
+        dateTo: 'November 2022',
+        bullets: [
+          [
+            { text: 'Title: ', strong: true },
+            {
+              text: 'Development and Deployment of a Cloud-Based System Architecture for Domain-Specific AutoML Systems',
+              link: 'bachelor-thesis',
             },
           ],
           [
-            { text: 'Supplementary Area: ', strong: true },
             {
-              text: 'Scientific and High-Performance Computing, focusing on parallel computing and optimization techniques',
+              text: 'Moving an existing automated machine learning (AutoML) pipeline to the cloud. After submitting the thesis (09/2022), part-time work until the end of the project',
             },
+          ],
+          [{ text: 'Design and deployment of an AutoML cloud architecture on Kubernetes (Oracle Cloud)' }],
+          [{ text: 'Implementation of a backend prototype (NestJS) for pipeline execution and labeling' }],
+          [{ text: 'Development of a demonstrator (React, ASP.NET Core) for managing research data' }],
+        ],
+      },
+      {
+        title: 'Internship',
+        subTitle: 'Infolytics AG, Cologne',
+        dateFrom: 'July 2018',
+        dateTo: 'September 2018',
+        bullets: [
+          [
+            { text: 'Work on the ' },
+            { text: 'sensor data platform', link: 'wind-energy-platform' },
+            { text: ' of the DFWind joint project (German research platform for wind energy), phase 2' },
           ],
           [
-            {
-              text: 'Explored machine learning, specifically computer vision, through coursework and hands-on projects',
-            },
+            { text: 'Implementation of a binary network protocol as a ' },
+            { text: 'Java', italic: true },
+            { text: ' library for unit tests and test data generation' },
           ],
           [
-            {
-              text: 'Actively participated in a committee responsible for selecting a new faculty member in the Computer Science department',
-            },
+            { text: 'Simulation of measurement stations on microcontrollers (' },
+            { text: 'C++', italic: true },
+            { text: ') as a data source for platform tests' },
           ],
+          [
+            { text: 'Co-development of a full-stack application for sensor management, including the REST interfaces (' },
+            { text: 'Jersey', italic: true },
+            { text: ', ' },
+            { text: 'Jetty', italic: true },
+            { text: ')' },
+          ],
+        ],
+      },
+    ],
+    education: [
+      {
+        title: 'Master of Science in Computer Science, with distinction',
+        subTitle: 'University of Cologne',
+        dateFrom: 'April 2023',
+        dateTo: 'December 2025',
+        bullets: [
+          [{ text: 'Focus: ', strong: true }, { text: 'Development of software-intensive systems' }],
+          [
+            { text: 'Supplementary area: ', strong: true },
+            { text: 'Scientific computing and high-performance computing' },
+          ],
+          [{ text: 'Application field: ', strong: true }, { text: 'Digital Humanities' }],
         ],
       },
       {
@@ -234,67 +174,19 @@ export const content: SiteContent = {
         dateTo: 'September 2022',
         bullets: [
           [
-            { text: 'Thesis: ', strong: true },
-            {
-              text: 'Development and Deployment of a Cloud-Based System Architecture for Domain-Specific AutoML Systems',
-            },
+            { text: 'Electives: ', strong: true },
+            { text: 'Software engineering, system design, internet technologies' },
           ],
-          [
-            {
-              text: 'Focused on software development, system design, and advanced internet technologies, i.e., cloud computing, full-stack development, and distributed systems',
-            },
-          ],
-          [
-            {
-              text: 'Supplementary studies in Business Administration (BWL), covering business processes and management concepts',
-            },
-          ],
+          [{ text: 'Minor: ', strong: true }, { text: 'Business administration' }],
         ],
       },
       {
-        title: 'Information Technology Assistant',
-        subTitle: 'Georg-Simon-Ohm-Berufskolleg',
-        dateFrom: 'August 2015',
-        dateTo: 'November 2018',
-        bullets: [
-          [
-            {
-              text: 'Develop applications in C# (.NET) and write modular C programs for microcontroller projects',
-            },
-          ],
-          [
-            {
-              text: 'Program microcontrollers to interface with peripherals using I2C/TWI protocols, managing data transfer and processing',
-            },
-          ],
-          [
-            {
-              text: 'Plan and set up local networks, configuring VLANs, IP address schemes, subnetting, and managing network traffic with switches, routers, and firewalls',
-            },
-          ],
-          [
-            {
-              text: 'Design and manage SQL databases, perform data normalization, write advanced queries',
-            },
-          ],
-        ],
-      },
-      {
-        title: 'General University Entrance Qualification',
-        subTitle: 'Georg-Simon-Ohm-Berufskolleg',
+        title: 'IT Assistant with General University Entrance Qualification (Abitur)',
+        subTitle: 'Georg-Simon-Ohm-Berufskolleg, Cologne',
         dateFrom: 'August 2015',
         dateTo: 'June 2018',
         bullets: [
-          [
-            { text: 'Major subjects: ', strong: true },
-            { text: 'Mathematics and Technical Computer Science' },
-          ],
-          [{ text: 'Acquired skills in problem-solving and analytical thinking' }],
-          [
-            {
-              text: 'Participated in various technical projects and team collaborations',
-            },
-          ],
+          [{ text: 'Advanced courses: ', strong: true }, { text: 'Mathematics and Technical Computer Science' }],
         ],
       },
     ],
@@ -302,232 +194,192 @@ export const content: SiteContent = {
   projects: {
     nonCommercial: [
       {
+        slug: 'master-thesis',
+        heading: "Master's Thesis: Framework for Heterogeneous Computing Environments",
+        subTitle: 'German Aerospace Center (DLR) · Institute for Software Technology',
+        dateFrom: 'April 2025',
+        dateTo: 'December 2025',
+        bullets: [
+          [
+            { text: 'Development of a central coordinator with tool registry and job control (' },
+            { text: 'Kotlin', italic: true },
+            { text: ', ' },
+            { text: 'Quarkus', italic: true },
+            { text: ')' },
+          ],
+          [
+            { text: 'Development of execution agents with platform adapters for Windows, Linux, Kubernetes and Slurm (' },
+            { text: 'Go', italic: true },
+            { text: ')' },
+          ],
+          [{ text: 'Pilot operation in another DLR project and further development by DLR' }],
+          [{ text: 'Publication of the results as a scientific paper (in preparation)' }],
+        ],
+        title:
+          'A Unifying Framework for Provisioning and Executing Computational Tools across Heterogeneous Computing Environments',
+        details: [
+          'At DLR, research software runs on Windows and Linux machines, in Kubernetes clusters and on Slurm-based HPC systems. Each of these environments provisions and runs tools differently, so the same software has to be integrated separately for every platform.',
+          'The goal of the thesis was a framework in which administrators register arbitrary command-line tools once, with typed arguments, and users then run them through a single REST API, no matter where they actually execute.',
+          'I built a central coordinator in Kotlin with Quarkus that handles the tool registry and job control, plus execution agents written in Go. Through platform adapters, the agents translate a platform-independent tool description into the native format of Windows, Linux, Kubernetes and Slurm, so the same tool definition runs unchanged in every environment.',
+          'The framework is in pilot use in another DLR project and is being developed further by DLR. A scientific paper on the results is in preparation.',
+        ],
+        skills: ['Kotlin', 'Quarkus', 'Go', 'REST', 'Kubernetes', 'Slurm'],
+      },
+      {
         slug: 'bachelor-thesis',
-        heading: "Bachelor's Thesis: AIxCell Project",
+        heading: "Bachelor's Thesis: AutoML in the Cloud (AIxCell)",
         subTitle: 'Fraunhofer IPT',
         dateFrom: 'March 2022',
         dateTo: 'November 2022',
         bullets: [
           [
-            { text: 'Migrated an existing AutoML pipeline to ' },
-            { text: 'Oracle Cloud Infrastructure (OCI)', italic: true },
-            { text: ' using the managed Kubernetes service "Container Engine for Kubernetes" (OKE)' },
-          ],
-          [
-            { text: 'Analyzed the existing local setup and redesigned it to run machine learning pipelines as scheduled ' },
+            { text: 'Design and deployment of an AutoML cloud architecture on ' },
             { text: 'Kubernetes', italic: true },
-            { text: ' tasks' },
+            { text: ' (' },
+            { text: 'Oracle Cloud', italic: true },
+            { text: ')' },
           ],
           [
-            { text: 'Added image upload and integrated image annotation via ' },
-            { text: 'Label Studio', italic: true },
-            { text: ' into the existing ' },
+            { text: 'Implementation of a backend prototype (' },
+            { text: 'NestJS', italic: true },
+            { text: ') for pipeline execution and labeling' },
+          ],
+          [
+            { text: 'Development of a demonstrator (' },
             { text: 'React', italic: true },
-            { text: ' frontend' },
-          ],
-          [
-            { text: 'Built a RESTful service to trigger, monitor, and report ' },
-            { text: 'AutoML', italic: true },
-            { text: ' pipeline results back to the frontend' },
-          ],
-        ],
-        details: [
-          "Bachelor's thesis conducted at Fraunhofer IPT as part of the AIxCell project, migrating an on-premise AutoML pipeline to the cloud to improve scalability and enable broader use across the project.",
-        ],
-        skills: [
-          'AutoML',
-          'Oracle Cloud Infrastructure (OCI)',
-          'Kubernetes (K8S)',
-          'MinIO',
-          'Oracle Kubernetes Engine (OKE)',
-          'Label Studio',
-          'NestJS',
-          'ReactJS',
-          'TypeScript',
-          'RESTful Services',
-        ],
-      },
-      {
-        slug: 'master-thesis',
-        heading: "Master's Thesis: Unified Tool Execution Framework",
-        subTitle: 'German Aerospace Center (DLR), Cologne',
-        dateFrom: 'June 2025',
-        dateTo: 'November 2025',
-        bullets: [
-          [
-            { text: 'Designed and implemented a framework that lets administrators register arbitrary command-line tools with typed arguments, executable by users through a ' },
-            { text: 'RESTful API', italic: true },
-          ],
-          [
-            {
-              text: 'Built a backend-agnostic abstraction layer that represents each tool as a single logical unit and translates execution requests into the target backend’s native format',
-            },
-          ],
-          [
-            { text: 'Implemented dispatch backends for ' },
-            { text: 'Kubernetes', italic: true },
             { text: ', ' },
-            { text: 'Slurm', italic: true },
-            { text: ', and a custom native runner, so the same tool definition runs unchanged across heterogeneous compute environments' },
-          ],
-          [
-            { text: 'Implemented the framework using ' },
-            { text: 'Quarkus/Kotlin', italic: true },
-            { text: ' and ' },
-            { text: 'Go', italic: true },
-            { text: ', deployed on ' },
-            { text: 'Kubernetes', italic: true },
+            { text: 'ASP.NET Core', italic: true },
+            { text: ') for managing research data' },
           ],
         ],
+        title: 'Development and Deployment of a Cloud-Based System Architecture for Domain-Specific AutoML Systems',
         details: [
-          'Master’s thesis conducted at the German Aerospace Center (DLR) in Cologne: "A Unifying Framework for Provisioning and Executing Computational Tools across Heterogeneous Computing Environments", completed with honors.',
+          'In the AIxCell research project at Fraunhofer IPT, the automated machine learning (AutoML) pipeline only ran locally. It was hard to scale, and other project partners could barely use it.',
+          'After analyzing the existing local setup, I designed a cloud architecture and deployed it on Kubernetes in Oracle Cloud (OKE), with the ML pipelines running as Kubernetes tasks.',
+          'On top of that I built a NestJS backend prototype for starting and monitoring pipelines and reporting their results back to the frontend. I extended the existing React application with image upload and image annotation via Label Studio, and built a demonstrator with React and ASP.NET Core for managing research data.',
+          'After submitting the thesis (09/2022), I kept working on the project part-time until it ended.',
         ],
-        skills: ['Quarkus', 'Kotlin', 'Golang', 'Kubernetes', 'Slurm', 'RESTful API'],
+        skills: ['Kubernetes', 'Oracle Cloud (OCI)', 'NestJS', 'React', 'ASP.NET Core'],
       },
     ],
     commercial: [
       {
-        slug: 'public-sector-platform',
-        heading: 'Public Sector Administration Software',
-        subTitle: 'Infolytics AG',
-        dateFrom: 'March 2024',
-        dateTo: 'Present',
-        bullets: [
-          [
-            { text: 'Owned a self-contained business module within a microservices architecture running on an ' },
-            { text: 'OpenShift', italic: true },
-            { text: ' cluster' },
-          ],
-          [
-            {
-              text: 'Conducted on-site requirements analysis with the client, aligning features directly with domain stakeholders',
-            },
-          ],
-          [
-            { text: 'Designed, architected, and implemented the module as a microservice with a ' },
-            { text: 'Spring Boot', italic: true },
-            { text: ' backend and ' },
-            { text: 'Angular', italic: true },
-            { text: ' frontend' },
-          ],
-          [
-            {
-              text: 'Built reusable base components for Spring Boot and Angular, adopted by other modules in the system',
-            },
-          ],
-          [
-            { text: 'Owned CI/CD pipelines and the build/deployment process using ' },
-            { text: 'GitLab CI', italic: true },
-          ],
-          [
-            { text: 'Introduced end-to-end testing with ' },
-            { text: 'Playwright', italic: true },
-            { text: ' to safeguard business functionality' },
-          ],
-        ],
-        details: [
-          'Greenfield administration software for the public sector, built and shipped for a government agency.',
-        ],
-        skills: [
-          'OpenShift',
-          'Microservices',
-          'Spring Boot',
-          'Angular',
-          'GitLab CI',
-          'Playwright',
-        ],
-      },
-      {
         slug: 'wind-energy-platform',
-        heading: 'Wind Energy Sensor Data Platform',
-        subTitle: 'Infolytics AG · DLR (DFWind)',
-        dateFrom: 'October 2018',
+        heading: 'Sensor Data Platform for the WiValdi Wind Energy Research Park',
+        subTitle: 'Infolytics AG · Client: DLR, DFWind joint project',
+        dateFrom: 'July 2018',
         dateTo: 'Present',
         bullets: [
+          [{ text: 'Overall technical responsibility for further development and support of the platform since 01/2026' }],
           [
-            { text: 'Started as a working student, developing the backend in ' },
-            { text: 'C++', italic: true },
-            { text: ' with ' },
-            { text: 'Boost.Asio', italic: true },
-            { text: ' and ' },
-            { text: 'unixODBC', italic: true },
-            { text: ', plus bugfixing and feature work in the ' },
-            { text: 'jQuery', italic: true },
-            { text: ' frontend' },
-          ],
-          [
-            {
-              text: 'Took over the project, coordinating directly with the client on extensions and architecture decisions',
-            },
-          ],
-          [
-            { text: 'Owned the local test infrastructure, including building and operating VMs on ' },
-            { text: 'Proxmox', italic: true },
-            { text: ' and automating provisioning/maintenance with ' },
-            { text: 'Ansible', italic: true },
-          ],
-          [
-            { text: 'Modernized the legacy stack: migrated the database from ' },
-            { text: 'MaxDB', italic: true },
+            { text: 'Migration of data storage from ' },
+            { text: 'SAP MaxDB', italic: true },
             { text: ' to ' },
-            { text: 'PostgreSQL', italic: true },
-            { text: ' and the frontend from legacy ' },
+            { text: 'PostgreSQL 18', italic: true },
+            { text: ', including several billion records' },
+          ],
+          [
+            { text: 'Incremental modernization of two legacy web applications from ' },
             { text: 'jQuery', italic: true },
             { text: ' to ' },
             { text: 'Angular 21', italic: true },
+            { text: ' without service interruption' },
           ],
+          [{ text: 'Aggregation and export sped up by more than a factor of 4 through asynchronous prefetching and multithreading' }],
+          [{ text: 'Analysis and resolution of hard-to-reproduce memory leaks and network protocol errors in production' }],
         ],
         details: [
-          'Platform for capturing and serving wind-park sensor measurement data, developed in collaboration with the German Aerospace Center (DLR) as part of the DFWind research project.',
+          'Distributed data platform for collecting, storing and analyzing measurement data from more than 2,000 sensors.',
         ],
         skills: [
-          'C++',
+          'C++17',
           'Boost.Asio',
           'unixODBC',
-          'jQuery',
-          'MaxDB',
-          'PostgreSQL',
+          'Thread-Pools',
+          'NetCDF',
+          'Java 17',
+          'Jetty',
+          'SAP MaxDB',
+          'PostgreSQL 18',
           'Angular 21',
-          'Proxmox VE',
-          'Ansible',
+          'jQuery',
+          'Valgrind',
+          'Wireshark',
+        ],
+      },
+      {
+        slug: 'public-sector-platform',
+        heading: 'Public Administration Application',
+        subTitle: 'Infolytics AG · Client: state authorities',
+        dateFrom: 'November 2025',
+        dateTo: 'Present',
+        bullets: [
+          [{ text: 'Independent design and implementation of two new business modules (microservices)' }],
+          [
+            { text: 'Maintenance of the GitOps deployment (' },
+            { text: 'Argo CD', italic: true },
+            { text: ', ' },
+            { text: 'Helm', italic: true },
+            { text: ') on ' },
+            { text: 'OpenShift', italic: true },
+          ],
+          [{ text: 'Iterative requirements gathering with clients and case workers in two-week sprints' }],
+          [{ text: 'Design and implementation of the role- and group-based permission model of the modules' }],
+          [
+            { text: 'Integration of ' },
+            { text: 'FIT-Connect', italic: true },
+            { text: ' for applications under the German Online Access Act (OZG) in coordination with the service providers' },
+          ],
+          [
+            { text: 'Automated integration tests against containerized databases with ' },
+            { text: 'Testcontainers', italic: true },
+          ],
+        ],
+        details: ['Replacement of an Oracle Forms system with a web application for processing applications.'],
+        skills: [
+          'Java 21',
+          'Spring Boot 3',
+          'JPA/Hibernate',
+          'Flyway',
+          'Oracle',
+          'Angular 21',
+          'JUnit',
+          'Testcontainers',
+          'FIT-Connect',
+          'Docker',
+          'Helm',
+          'Argo CD',
+          'OpenShift',
         ],
       },
       {
         slug: 'logistics-project',
-        heading: 'Logistics Document Archive System',
-        subTitle: 'Infolytics AG',
-        dateFrom: 'March 2022',
-        dateTo: 'February 2024',
+        heading: 'Document Archive',
+        subTitle: 'Infolytics AG · Client: international logistics provider',
+        dateFrom: 'August 2023',
+        dateTo: 'December 2024',
         bullets: [
           [
-            { text: 'Owned the ' },
+            { text: 'Rebuild of the frontend (' },
             { text: 'Angular', italic: true },
-            { text: ' frontend, including its overall architecture' },
+            { text: ', ' },
+            { text: 'NgRx', italic: true },
+            { text: ') for an existing microservice architecture' },
           ],
           [
-            {
-              text: 'Mentored a working student and an apprentice, guiding them through development tasks',
-            },
+            { text: 'Single sign-on integration via ' },
+            { text: 'Microsoft Entra ID', italic: true },
           ],
           [
-            {
-              text: 'Built reusable base components and defined frontend coding standards',
-            },
-          ],
-          [
-            { text: 'Automated DTO and service code generation from ' },
-            { text: 'Swagger/OpenAPI', italic: true },
-          ],
-          [
-            {
-              text: 'Implemented core UI functionality for document management, search, and requests',
-            },
+            { text: 'Automated quality assurance: pre-commit hooks (' },
+            { text: 'Husky', italic: true },
+            { text: '), CI pipeline, ' },
+            { text: 'Playwright', italic: true },
+            { text: ' regression tests' },
           ],
         ],
-        details: [
-          'Web-based document archive system for storing, managing, and requesting documents on behalf of customers.',
-        ],
-        skills: ['Angular', 'Swagger/OpenAPI', 'Code Generation'],
+        details: ['Customer portal for storing, managing and requesting documents.'],
+        skills: ['Angular 17', 'NgRx', 'Playwright', 'Husky', 'Entra ID', 'OIDC'],
       },
     ],
   },

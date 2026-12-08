@@ -5,7 +5,7 @@ import SkillLayout from '@/components/ui/SkillLayout.astro'
 import Base from '@/layouts/Base.astro'
 import Hero from '@/partials/Hero.astro'
 import ProjectsSection from './ProjectsSection.astro'
-import { languages, frontend, backend, cloud, containers, others } from '@/i18n/content/skills'
+import { skillGroups } from '@/i18n/content/skills'
 import { useTranslations } from '@/i18n/utils'
 
 const t = useTranslations('en')
@@ -27,15 +27,15 @@ const t = useTranslations('en')
       > respectively, graduating the latter with honors.
     </p>
     <p class="text-muted-foreground text-justify">
-      In my free time I like to stay active – mostly playing badminton or
+      In my free time I like to stay active, mostly playing badminton or
       bouldering. Whenever the opportunity arises, I also enjoy traveling and
       go scuba diving along the way.
     </p>
     <p class="text-muted-foreground text-justify">
-      Outside of work, I also enjoy spending my personal time on IT. I work
-      on my own projects – often in languages like Go or Rust, which I use
-      less frequently in my day-to-day job. I'm also into self-hosting and
-      homelabbing, and I like trying out new technologies.
+      I spend a good part of my free time on IT as well. I work on my own
+      projects, often in Go or Rust, which I rarely use at my job. I also
+      run a homelab, self-host a few services and like trying out new
+      technologies.
     </p>
     <p class="text-muted-foreground text-justify">
       And when I'm not out and about or at my computer, I like to cook. Pizza
@@ -44,12 +44,7 @@ const t = useTranslations('en')
   </Section>
 
   <Section title={t('section.skills')}>
-    <SkillLayout title="Languages" skills={languages} />
-    <SkillLayout title="Frontend" skills={frontend} />
-    <SkillLayout title="Backend" skills={backend} />
-    <SkillLayout title="Cloud Providers" skills={cloud} />
-    <SkillLayout title="Containers and Infrastructure" skills={containers} />
-    <SkillLayout title="Others Technologies" skills={others} />
+    {skillGroups.map((g) => <SkillLayout title={g.title.en} skills={g.skills} />)}
   </Section>
 
   <Section title={t('section.projects')}>

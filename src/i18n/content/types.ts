@@ -7,11 +7,18 @@ export interface TimelineBulletPart {
 
 export type TimelineBullet = TimelineBulletPart[]
 
+export interface TimelinePhase {
+  from: string
+  label: string
+}
+
 export interface TimelineEntryContent {
   title: string
   subTitle?: string
   dateFrom: string
   dateTo?: string
+  /** employment phases, shown as a row above the bullets */
+  phases?: TimelinePhase[]
   bullets: TimelineBullet[]
 }
 
@@ -24,6 +31,8 @@ export interface TimelineContent {
 export interface ProjectEntryContent {
   slug: string
   heading: string
+  /** e.g. the official thesis title, shown on the card */
+  title?: string
   subTitle?: string
   dateFrom: string
   dateTo?: string
