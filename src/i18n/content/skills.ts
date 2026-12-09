@@ -18,11 +18,18 @@ export const skillGroups = [
   },
   {
     title: { de: 'Schnittstellen & Protokolle', en: 'APIs & Protocols' },
-    skills: ['REST', 'OIDC (Entra ID)'],
+    skills: ['REST', 'OIDC (Entra ID, Keycloak)'],
   },
   {
     title: { de: 'Frontend', en: 'Frontend' },
-    skills: ['Angular', 'NgRx', 'React', 'jQuery'],
+    skills: [
+      'Angular',
+      'NgRx',
+      'React',
+      'jQuery',
+      'Vaadin Flow',
+      'Oracle Forms',
+    ],
   },
   {
     title: { de: 'Datenbanken & Persistenz', en: 'Databases & Persistence' },
@@ -45,6 +52,7 @@ export const skillGroups = [
       'Docker',
       'Kubernetes/OpenShift',
       'Helm',
+      'Tilt',
       'Slurm',
       'Oracle Cloud (OCI)',
     ],

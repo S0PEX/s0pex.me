@@ -17,8 +17,8 @@ export const content: SiteContent = {
         phases: [
           { from: '10/2018', label: 'Working student' },
           { from: '10/2022', label: 'Full-time' },
-          { from: '04/2023', label: "Part-time, 30 h/week (master's)" },
-          { from: '01/2026', label: 'Full-time' },
+          { from: '04/2023', label: 'Part-time, 30 h/week (studies)' },
+          { from: '01/2026', label: 'Full-time again' },
         ],
         bullets: [
           [
@@ -33,70 +33,64 @@ export const content: SiteContent = {
               link: 'public-sector-platform',
             },
             { text: ', ' },
+            {
+              text: 'PROFI feasibility study',
+              link: 'profi-feasibility-study',
+            },
+            { text: ', ' },
             { text: 'document archive', link: 'logistics-project' },
           ],
-          [{ text: 'Technical effort estimates for bid calculation' }],
           [
             {
-              text: 'Requirements workshops and user training with customers and end users',
+              text: 'Requirements workshops with customers and technical effort estimates for bids',
             },
           ],
           [
-            {
-              text: 'Design, implementation and maintenance of RESTful microservices based on ',
-            },
+            { text: 'Development of backends in ' },
             { text: 'Java', italic: true },
-            { text: ', ' },
+            { text: ' (' },
             { text: 'Spring Boot', italic: true },
-            { text: ' and ' },
+            { text: ', ' },
             { text: 'Hibernate', italic: true },
-          ],
-          [
-            { text: 'Development of web applications with ' },
-            { text: 'Angular', italic: true },
-            {
-              text: ': business processes, input forms and reusable components',
-            },
-          ],
-          [{ text: 'Integration of third-party APIs and external services' }],
-          [
-            {
-              text: 'Analysis and redesign of existing workflows when migrating legacy systems',
-            },
-          ],
-          [
-            {
-              text: 'Development of distributed C++ backends with asynchronous network I/O (',
-            },
+            { text: ') and ' },
+            { text: 'C++', italic: true },
+            { text: ' (' },
             { text: 'Boost.Asio', italic: true },
-            { text: ') and database access (' },
-            { text: 'unixODBC', italic: true },
-            { text: ')' },
+            { text: ') as well as web applications with ' },
+            { text: 'Angular', italic: true },
+          ],
+          [
+            {
+              text: 'As-is analysis of legacy systems and development of modernization strategies',
+            },
           ],
           [
             { text: 'Design of CI/CD pipelines (' },
             { text: 'GitLab CI/CD', italic: true },
-            { text: '), maintenance of GitOps deployments (' },
+            { text: ', ' },
+            { text: 'GitHub Actions', italic: true },
+            { text: ') and GitOps deployments (' },
             { text: 'Argo CD', italic: true },
             { text: ') on ' },
-            { text: 'Kubernetes', italic: true },
-            { text: ' and ' },
             { text: 'OpenShift', italic: true },
           ],
           [
-            { text: 'Provisioning of virtual machines on ' },
+            { text: 'Provisioning and configuration of virtual machines (' },
             { text: 'Proxmox', italic: true },
-            { text: ' and their configuration with ' },
+            { text: ', ' },
             { text: 'Ansible', italic: true },
+            { text: ') and local development environments (' },
+            { text: 'Tilt', italic: true },
+            { text: ')' },
           ],
           [
             {
-              text: 'Mentoring of apprentices as well as onboarding and supporting new employees',
+              text: 'Mentoring of apprentices and onboarding of new employees',
             },
           ],
           [
             {
-              text: 'Go-to person for agentic coding: internal workshops and building skills, agents and AGENTS.md files',
+              text: 'Internal workshops and talks on agentic coding, building agent skills, subagents and AGENTS.md files',
             },
           ],
         ],
@@ -442,7 +436,7 @@ export const content: SiteContent = {
             },
             { text: 'Claude Code', italic: true },
             {
-              text: ' across frontend and backend, plus AI code reviews in the CI/CD pipeline',
+              text: ' across frontend and backend, plus introduction of AI code reviews in the CI/CD pipeline',
             },
           ],
           [
@@ -497,6 +491,36 @@ export const content: SiteContent = {
         ],
       },
       {
+        slug: 'profi-feasibility-study',
+        heading:
+          'Feasibility Study for Migrating the PROFI Funding Management System',
+        subTitle: 'Infolytics AG · Client: DLR',
+        dateFrom: 'September 2026',
+        dateTo: 'December 2026',
+        bullets: [
+          [
+            {
+              text: 'Preparation and facilitation of on-site workshops analysing the application, processes and IT skills',
+            },
+          ],
+          [
+            {
+              text: 'Development of several options and a transition plan as a basis for decision-making',
+            },
+          ],
+          [
+            { text: 'Proof of concept for embedding ' },
+            { text: 'Vaadin Flow', italic: true },
+            { text: ' views in ' },
+            { text: 'Oracle Forms', italic: true },
+          ],
+        ],
+        details: [
+          'Assessment of a gradual move from Oracle Forms to a successor technology.',
+        ],
+        skills: ['Oracle Forms', 'Java', 'Vaadin Flow'],
+      },
+      {
         slug: 'logistics-project',
         heading: 'Document Archive',
         subTitle: 'Infolytics AG · Client: international logistics provider',
@@ -515,9 +539,9 @@ export const content: SiteContent = {
             { text: 'Microsoft Entra ID', italic: true },
           ],
           [
-            { text: 'Automated quality assurance: pre-commit hooks (' },
+            { text: 'Setup of quality assurance with ' },
             { text: 'Husky', italic: true },
-            { text: '), CI pipeline, ' },
+            { text: ' hooks, CI pipeline and ' },
             { text: 'Playwright', italic: true },
             { text: ' regression tests' },
           ],

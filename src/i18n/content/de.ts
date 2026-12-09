@@ -17,8 +17,8 @@ export const content: SiteContent = {
         phases: [
           { from: '10/2018', label: 'Werkstudent' },
           { from: '10/2022', label: 'Vollzeit' },
-          { from: '04/2023', label: 'Teilzeit, 30 Std./Woche (Master)' },
-          { from: '01/2026', label: 'Vollzeit' },
+          { from: '04/2023', label: 'Teilzeit, 30 Std./Woche (Studium)' },
+          { from: '01/2026', label: 'wieder Vollzeit' },
         ],
         bullets: [
           [
@@ -33,74 +33,66 @@ export const content: SiteContent = {
               link: 'public-sector-platform',
             },
             { text: ', ' },
+            {
+              text: 'Machbarkeitsstudie PROFI',
+              link: 'profi-feasibility-study',
+            },
+            { text: ', ' },
             { text: 'Dokumentenarchiv', link: 'logistics-project' },
           ],
           [
             {
-              text: 'Erstellung technischer Aufwandsschätzungen für die Angebotskalkulation',
+              text: 'Anforderungsworkshops mit Kunden und technische Aufwandsschätzungen für Angebote',
             },
           ],
           [
-            {
-              text: 'Anforderungsworkshops und Anwenderschulungen mit Kunden und Endnutzern',
-            },
-          ],
-          [
-            {
-              text: 'Konzeption, Implementierung und Wartung von RESTful-Microservices auf Basis von ',
-            },
+            { text: 'Entwicklung von Backends in ' },
             { text: 'Java', italic: true },
-            { text: ', ' },
+            { text: ' (' },
             { text: 'Spring Boot', italic: true },
-            { text: ' und ' },
+            { text: ', ' },
             { text: 'Hibernate', italic: true },
-          ],
-          [
-            { text: 'Entwicklung von Webanwendungen mit ' },
-            { text: 'Angular', italic: true },
-            {
-              text: ': Geschäftsprozesse, Eingabemasken und wiederverwendbare Komponenten',
-            },
-          ],
-          [{ text: 'Anbindung von Drittanbieter-APIs und externen Diensten' }],
-          [
-            {
-              text: 'Analyse und Neugestaltung bestehender Workflows bei der Migration von Altsystemen',
-            },
-          ],
-          [
-            {
-              text: 'Entwicklung verteilter C++-Backends mit asynchroner Netzwerk-I/O (',
-            },
+            { text: ') und ' },
+            { text: 'C++', italic: true },
+            { text: ' (' },
             { text: 'Boost.Asio', italic: true },
-            { text: ') und Datenbankanbindung (' },
-            { text: 'unixODBC', italic: true },
-            { text: ')' },
+            { text: ') sowie Webanwendungen mit ' },
+            { text: 'Angular', italic: true },
+          ],
+          [
+            {
+              text: 'Ist-Analyse von Legacy-Systemen und Erarbeitung von Modernisierungsstrategien',
+            },
           ],
           [
             { text: 'Konzeption von CI/CD-Pipelines (' },
             { text: 'GitLab CI/CD', italic: true },
-            { text: '), Pflege von GitOps-Deployments (' },
+            { text: ', ' },
+            { text: 'GitHub Actions', italic: true },
+            { text: ') und GitOps-Deployments (' },
             { text: 'Argo CD', italic: true },
             { text: ') auf ' },
-            { text: 'Kubernetes', italic: true },
-            { text: ' und ' },
             { text: 'OpenShift', italic: true },
           ],
           [
-            { text: 'Provisionierung virtueller Maschinen auf ' },
+            {
+              text: 'Provisionierung und Konfiguration virtueller Maschinen (',
+            },
             { text: 'Proxmox', italic: true },
-            { text: ' und deren Konfiguration mit ' },
+            { text: ', ' },
             { text: 'Ansible', italic: true },
+            { text: ') sowie lokaler Entwicklungsumgebungen (' },
+            { text: 'Tilt', italic: true },
+            { text: ')' },
           ],
           [
             {
-              text: 'Mentoring von Auszubildenden sowie Einarbeitung und Betreuung neuer Mitarbeiter',
+              text: 'Mentoring von Auszubildenden und Einarbeitung neuer Mitarbeiter',
             },
           ],
           [
             {
-              text: 'Ansprechpartner für Agentic Coding: interne Workshops sowie Erstellung von Skills, Agents und AGENTS.md',
+              text: 'Interne Workshops und Vorträge zu Agentic Coding, Erstellung von Agent Skills, Subagents und AGENTS.md',
             },
           ],
         ],
@@ -143,7 +135,7 @@ export const content: SiteContent = {
           ],
           [
             {
-              text: 'Veröffentlichung der Ergebnisse als wissenschaftliches Paper (in Vorbereitung)',
+              text: 'Wissenschaftliche Veröffentlichung zu den Ergebnissen (in Vorbereitung)',
             },
           ],
         ],
@@ -303,7 +295,7 @@ export const content: SiteContent = {
           ],
           [
             {
-              text: 'Veröffentlichung der Ergebnisse als wissenschaftliches Paper (in Vorbereitung)',
+              text: 'Wissenschaftliche Veröffentlichung zu den Ergebnissen (in Vorbereitung)',
             },
           ],
         ],
@@ -313,7 +305,7 @@ export const content: SiteContent = {
           'Forschungssoftware läuft am DLR auf Windows- und Linux-Rechnern, in Kubernetes-Clustern und auf Slurm-basierten HPC-Systemen. Jede dieser Umgebungen stellt Tools anders bereit und führt sie anders aus, deshalb muss dieselbe Software für jede Plattform separat eingebunden werden.',
           'Ziel der Arbeit war ein Framework, bei dem Administratoren beliebige Kommandozeilen-Tools einmalig mit typisierten Argumenten registrieren und Nutzer sie anschließend über eine einheitliche REST-API ausführen, egal wo die Tools am Ende laufen.',
           'Umgesetzt habe ich dafür einen zentralen Koordinator in Kotlin mit Quarkus, der Tool-Registry und Job-Steuerung übernimmt, sowie Execution-Agents in Go. Die Agents übersetzen eine plattformunabhängige Tool-Beschreibung über Plattformadapter in das native Format von Windows, Linux, Kubernetes und Slurm, sodass dieselbe Tool-Definition unverändert in allen Umgebungen läuft.',
-          'Das Framework ist in einem weiteren DLR-Projekt im Pilotbetrieb und wird vom DLR weiterentwickelt. Ein wissenschaftliches Paper zu den Ergebnissen ist in Vorbereitung.',
+          'Das Framework ist in einem weiteren DLR-Projekt im Pilotbetrieb und wird vom DLR weiterentwickelt. Eine wissenschaftliche Veröffentlichung zu den Ergebnissen ist in Vorbereitung.',
         ],
         skills: ['Kotlin', 'Quarkus', 'Go', 'REST', 'Kubernetes', 'Slurm'],
       },
@@ -441,7 +433,7 @@ export const content: SiteContent = {
             },
             { text: 'Claude Code', italic: true },
             {
-              text: ' in Frontend und Backend sowie KI-Code-Reviews in der CI/CD-Pipeline',
+              text: ' in Frontend und Backend sowie Einführung von KI-Code-Reviews in der CI/CD-Pipeline',
             },
           ],
           [
@@ -496,6 +488,36 @@ export const content: SiteContent = {
         ],
       },
       {
+        slug: 'profi-feasibility-study',
+        heading:
+          'Machbarkeitsstudie zur Migration des Fördermanagementsystems PROFI',
+        subTitle: 'Infolytics AG · Auftraggeber: DLR',
+        dateFrom: 'September 2026',
+        dateTo: 'Dezember 2026',
+        bullets: [
+          [
+            {
+              text: 'Vorbereitung und Durchführung von Vor-Ort-Workshops zur Bestandsanalyse von Anwendung, Prozessen und IT-Kompetenzen',
+            },
+          ],
+          [
+            {
+              text: 'Erarbeitung mehrerer Handlungsoptionen und eines Übergangsplans als Entscheidungsgrundlage',
+            },
+          ],
+          [
+            { text: 'Proof of Concept zur Einbettung von ' },
+            { text: 'Vaadin Flow', italic: true },
+            { text: '-Ansichten in ' },
+            { text: 'Oracle Forms', italic: true },
+          ],
+        ],
+        details: [
+          'Bewertung eines schrittweisen Umstiegs von Oracle Forms auf eine Nachfolgetechnologie.',
+        ],
+        skills: ['Oracle Forms', 'Java', 'Vaadin Flow'],
+      },
+      {
         slug: 'logistics-project',
         heading: 'Dokumentenarchiv',
         subTitle:
@@ -515,11 +537,9 @@ export const content: SiteContent = {
             { text: 'Microsoft Entra ID', italic: true },
           ],
           [
-            {
-              text: 'Aufbau einer automatisierten Qualitätssicherung: Pre-Commit-Hooks (',
-            },
+            { text: 'Aufbau der Qualitätssicherung mit ' },
             { text: 'Husky', italic: true },
-            { text: '), CI-Pipeline, ' },
+            { text: '-Hooks, CI-Pipeline und ' },
             { text: 'Playwright', italic: true },
             { text: '-Regressionstests' },
           ],
